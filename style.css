@@ -18,3 +18,5 @@ footer{border-top:1px solid var(--ln);margin-top:64px;padding:22px 20px 40px;col
 .prod{display:block;color:var(--tx);text-decoration:none}.prod img{width:100%;border-radius:8px;border:1px solid var(--ln);margin-bottom:6px}.prod:hover{border-color:var(--gr)}.prod .mehr{color:var(--gr);font-size:14px}.leer{color:var(--mut)}
 .grid:has(.prod){align-items:start}
 .lang{font-size:13px;color:var(--mut)}.lang a{margin:0 2px}.lang a.akt{color:var(--tx);font-weight:600}
+.artikel{max-width:820px}.artikel h1{font-size:34px;line-height:1.2;margin:48px 0 16px}
+.ilu{display:block;width:100%;height:auto;margin:0 0 10px}.ilu.gross{max-width:520px;margin:6px 0 14px}
