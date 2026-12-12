@@ -21,3 +21,7 @@ footer{border-top:1px solid var(--ln);margin-top:64px;padding:22px 20px 40px;col
 .artikel{max-width:820px}.artikel h1{font-size:34px;line-height:1.2;margin:48px 0 16px}
 .ilu{display:block;width:100%;height:auto;margin:0 0 10px}.ilu.gross{max-width:520px;margin:6px 0 14px}
 video.vid{width:100%;border-radius:8px;border:1px solid var(--ln);display:block;background:#131722}
+.stufen{display:block;margin:10px 0 4px;text-decoration:none;color:var(--tx)}.stufen .kopf{font-size:12px;color:var(--mut);margin-bottom:4px}
+.stufen .reihe{display:flex;gap:4px;flex-wrap:wrap}.stufen span.s{font-size:12px;padding:3px 8px;border-radius:4px;border:1px solid var(--ln);color:var(--mut)}
+.stufen span.s.voll{background:var(--gr);border-color:var(--gr);color:#08201d;font-weight:600}.stufen span.s.mit{border:1px dashed var(--gr);color:var(--gr)}
+.stufen .weiter{font-size:12px;color:var(--gr);margin-top:4px}.stufen:hover .weiter{text-decoration:underline}

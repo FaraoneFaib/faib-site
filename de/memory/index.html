@@ -3,8 +3,8 @@
 <link rel="stylesheet" href="../../style.css"></head><body>
 <header><nav><b><a href="../index.html" style="color:var(--tx);text-decoration:none">Faraone Fractal Solutions</a></b><a href="#concept">Konzept</a><a href="#memory-lines">Memory Lines</a><a href="#memory-zones">Memory Zones</a><a href="#settings">Einstellungen</a><a href="#examples">Beispiele</a><a href="../../impressum.html">Impressum</a><span class="lang"><a href="../../memory/index.html">EN</a> | <a href="index.html" class="akt">DE</a></span></nav>
 <div class="hero"><h1>Wählen Sie, wie viel Gedächtnis der Markt trägt – und sehen Sie, wie weit dieses Gedächtnis in die Zukunft reicht.</h1>
-<p>FAIB Memory Lines &amp; Zones sind zwei Indikatoren für ATAS. Sie machen das Gedächtnis des Marktes sichtbar: wo sich die Trendlinien vergangener Trends bündeln und wo der Markt früher gedreht hat. Beide arbeiten nur mit Preisdaten (Level 1) – keine Orderflow-, Footprint- oder DOM-Daten, kein spezieller Datenfeed. Reine Preisstruktur – sonst nichts.</p>
-<span class="tag">jeder Markt</span><span class="tag">jeder Charttyp – Sekunden, Minuten, Range</span><span class="tag">Modus Simple &amp; Professional</span><span class="tag">nur Preisdaten – kein Orderflow nötig</span></div></header>
+<p>FAIB Memory Lines &amp; Zones sind zwei Indikatoren für ATAS. Sie machen das Gedächtnis des Marktes sichtbar: wo sich die Trendlinien vergangener Trends bündeln und wo der Markt früher gedreht hat. Beide arbeiten nur mit Preisdaten (Level-1-Daten) – keine Orderflow-, Footprint- oder DOM-Daten, kein spezieller Datenfeed. Reine Preisstruktur – sonst nichts.</p>
+<span class="tag">jeder Markt</span><span class="tag">jeder Charttyp – Sekunden, Minuten, Range</span><span class="tag">Modus Simple &amp; Professional</span><span class="tag">nur Preisdaten – kein Orderflow nötig</span><a class="stufen" href="../index.html#structure"><div class="kopf">FAIB Memory Lines · wo es in den fünf Stufen einer Trading-Entscheidung steht</div><div class="reihe"><span class="s voll">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="weiter">Voll = Hauptstufe · gestrichelt = unterstützt · → das Fünf-Stufen-Konzept</div></a><a class="stufen" href="../index.html#structure"><div class="kopf">FAIB Memory Zones · wo es in den fünf Stufen einer Trading-Entscheidung steht</div><div class="reihe"><span class="s">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s mit">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="weiter">Voll = Hauptstufe · gestrichelt = unterstützt · → das Fünf-Stufen-Konzept</div></a></div></header>
 <main>
 <div class="umsch" role="group" aria-label="Farbmodus"><button class="an" data-m="dir">Direction</button><button data-m="den">Density</button></div><span class="auto" id="auto">wechselt automatisch · Klick hält eine Ansicht fest</span>
 <div class="drei">
@@ -35,7 +35,7 @@ else{document.getElementById('auto').textContent='';}})();
 <figure><img src="../../img/b6.png" alt="Schema: viele mögliche Trendlinien und ein Bündel"><figcaption>Schema: viele mögliche Trendlinien durch vergangene Wendepunkte, durch das ganze Feld verlängert. Wo sie sich bündeln, entsteht eine Zone.</figcaption></figure>
 <p class="note">Die Projektion ist keine Prognose. Sie verlängert die Linien, die es heute gibt, und zählt, wo sie sich bündeln werden. Wie der Algorithmus die Linien auswählt und die Bündel findet, ist der Kern des Werkzeugs und wird nicht veröffentlicht.</p>
 
-<h2 id="memory-lines">FAIB Memory Lines</h2>
+<h2 id="memory-lines">FAIB Memory Lines</h2><a class="stufen" href="../index.html#structure"><div class="kopf">FAIB Memory Lines · wo es in den fünf Stufen einer Trading-Entscheidung steht</div><div class="reihe"><span class="s voll">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="weiter">Voll = Hauptstufe · gestrichelt = unterstützt · → das Fünf-Stufen-Konzept</div></a>
 <p><b>Die Frage dahinter:</b> Wo treffen sich alte Trends heute und morgen?</p>
 <h3>All oder Unbroken</h3>
 <table><tr><th>Lines counted</th><th>Was gezählt wird</th><th>Was Sie sehen</th></tr>
@@ -72,7 +72,7 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 </script>
 <p class="note">Statistische Prüfung (MNQ, historische Daten): Bündel der Memory Lines zogen spätere Wendepunkte deutlich häufiger an als Zufall, bestätigt in zwei getrennten Zeiträumen. Vergangene Ergebnisse sind keine Garantie.</p>
 
-<h2 id="memory-zones">FAIB Memory Zones</h2>
+<h2 id="memory-zones">FAIB Memory Zones</h2><a class="stufen" href="../index.html#structure"><div class="kopf">FAIB Memory Zones · wo es in den fünf Stufen einer Trading-Entscheidung steht</div><div class="reihe"><span class="s">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s mit">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="weiter">Voll = Hauptstufe · gestrichelt = unterstützt · → das Fünf-Stufen-Konzept</div></a>
 <p><b>Die Frage dahinter:</b> Wo hat der Markt früher gedreht?</p>
 <figure><img src="../../img/btczl.jpg" alt="Bitcoin 2019 bis 2026 mit FAIB Memory Lines und Memory Zones"><figcaption>Bitcoin-Futures 2019 – Dez. 2026: Memory Lines (Unbroken, 100-Tage-Projektion) und Memory Zones zusammen.</figcaption></figure>
 <h3>Swing, Hit und Grid</h3>
