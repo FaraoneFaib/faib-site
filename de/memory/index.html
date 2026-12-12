@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAIB Memory Lines &amp; Zones – Indikatoren für ATAS · Faraone Fractal Solutions</title><meta name="description" content="FAIB Memory Lines und Memory Zones: ATAS-Indikatoren, die das Gedächtnis des Marktes sichtbar machen – Bündel vergangener Trendlinien mit Projektion in die Zukunft und Zonen früherer Wendepunkte.">
+<link rel="stylesheet" href="../../style.css"></head><body>
+<header><nav><b><a href="../index.html" style="color:var(--tx);text-decoration:none">Faraone Fractal Solutions</a></b><a href="#concept">Konzept</a><a href="#memory-lines">Memory Lines</a><a href="#memory-zones">Memory Zones</a><a href="#settings">Einstellungen</a><a href="#examples">Beispiele</a><a href="../../impressum.html">Impressum</a><span class="lang"><a href="../../memory/index.html">EN</a> | <a href="index.html" class="akt">DE</a></span></nav>
+<div class="hero"><h1>Wählen Sie, wie viel Gedächtnis der Markt trägt – und sehen Sie, wie weit dieses Gedächtnis in die Zukunft reicht.</h1>
+<p>FAIB Memory Lines &amp; Zones sind zwei Indikatoren für ATAS. Sie machen das Gedächtnis des Marktes sichtbar: wo sich die Trendlinien vergangener Trends bündeln und wo der Markt früher gedreht hat. Beide arbeiten nur mit Preisdaten (Level 1) – keine Orderflow-, Footprint- oder DOM-Daten, kein spezieller Datenfeed. Reine Preisstruktur – sonst nichts.</p>
+<span class="tag">jeder Markt</span><span class="tag">jeder Charttyp – Sekunden, Minuten, Range</span><span class="tag">Modus Simple &amp; Professional</span><span class="tag">nur Preisdaten – kein Orderflow nötig</span></div></header>
+<main>
+<div class="umsch" role="group" aria-label="Farbmodus"><button class="an" data-m="dir">Direction</button><button data-m="den">Density</button></div><span class="auto" id="auto">wechselt automatisch · Klick hält eine Ansicht fest</span>
+<div class="drei">
+<figure><img src="../../img/gc_dir.jpg" data-dir="../../img/gc_dir.jpg" data-den="../../img/gc_den.jpg" alt="Gold-Futures mit FAIB Memory Lines"><figcaption>Gold · 5 Min · 20 Tage</figcaption></figure>
+<figure><img src="../../img/cl_dir.jpg" data-dir="../../img/cl_dir.jpg" data-den="../../img/cl_den.jpg" alt="Rohöl-Futures mit FAIB Memory Lines"><figcaption>Rohöl · 5 Min · 20 Tage</figcaption></figure>
+<figure><img src="../../img/mnq_dir.jpg" data-dir="../../img/mnq_dir.jpg" data-den="../../img/mnq_den.jpg" alt="Micro-Nasdaq-Futures mit FAIB Memory Lines"><figcaption>Micro Nasdaq · 5 Min</figcaption></figure>
+</div>
+<p class="leg" id="leg">Direction: grün = Gedächtnis von Aufwärtstrends · rot = von Abwärtstrends · gelb = Balance (beide Seiten etwa gleich).</p>
+<figure><img src="../../img/btcz.jpg" alt="Bitcoin Memory Zones"><figcaption>Und das waagrechte Gedächtnis: Bitcoin 2019 – Dez. 2026, nur Memory Zones (scharfe Bänder).</figcaption></figure>
+<script>
+(function(){var b=document.querySelectorAll('.umsch button'),L=document.getElementById('leg'),imgs=document.querySelectorAll('.drei img'),
+T={dir:'Direction: grün = Gedächtnis von Aufwärtstrends · rot = von Abwärtstrends · gelb = Balance (beide Seiten etwa gleich).',
+den:'Density: Farbe nur nach der Anzahl gebündelter Linien – blau = wenige, orange/weiß = dicht.'},m='dir',fix=false,
+ruhig=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+imgs.forEach(function(i){new Image().src=i.dataset.den;});
+function zeig(n){m=n;b.forEach(function(y){y.classList.toggle('an',y.dataset.m===n)});
+imgs.forEach(function(i){i.style.opacity=0;setTimeout(function(){i.src=i.dataset[n];i.style.opacity=1;},250);});L.textContent=T[n];}
+b.forEach(function(x){x.addEventListener('click',function(){fix=true;document.getElementById('auto').textContent='';zeig(x.dataset.m);});});
+if(!ruhig){setInterval(function(){if(!fix)zeig(m==='dir'?'den':'dir');},5000);}
+else{document.getElementById('auto').textContent='';}})();
+</script>
+
+<h2 id="concept">Das Konzept</h2>
+<p>Ein Markt vergisst nicht sofort. Trends und Wendepunkte hinterlassen Spuren, an denen der Preis später oft wieder reagiert. Die beiden Indikatoren zeigen diese Spuren auf zwei Arten.</p>
+<div class="grid">
+<div class="card"><h3>Memory Lines – das schräge Gedächtnis der Trends</h3><p>Der Indikator zeichnet nicht eine Trendlinie, sondern sehr viele mögliche Trendlinien durch vergangene Wendepunkte – so, wie ein Trader sie von Hand zeichnen würde, nur vollständig. Die Linien laufen durch den ganzen Chart weiter, auch wenn der Trend längst vorbei ist. Wo sich viele von ihnen bei gleichem Preis und gleicher Zeit kreuzen, entsteht eine Zone. Weil die Linien schräg verlaufen, wandern auch die Zonen schräg durch die Zeit. Rechts der letzten Kerze sehen Sie, wo sich die heutigen Linien als Nächstes bündeln.</p></div>
+<div class="card"><h3>Memory Zones – das waagrechte Gedächtnis der Wendepunkte</h3><p>Jeder abgeschlossene Wendepunkt hinterlässt ein Preisniveau. Wo sich viele frühere Hochs und Tiefs stapeln, entsteht eine waagrechte Zone. Grün = überwiegend frühere Tiefs (war Unterstützung), rot = überwiegend frühere Hochs (war Widerstand), gelb = beides.</p></div></div>
+<figure><img src="../../img/b6.png" alt="Schema: viele mögliche Trendlinien und ein Bündel"><figcaption>Schema: viele mögliche Trendlinien durch vergangene Wendepunkte, durch das ganze Feld verlängert. Wo sie sich bündeln, entsteht eine Zone.</figcaption></figure>
+<p class="note">Die Projektion ist keine Prognose. Sie verlängert die Linien, die es heute gibt, und zählt, wo sie sich bündeln werden. Wie der Algorithmus die Linien auswählt und die Bündel findet, ist der Kern des Werkzeugs und wird nicht veröffentlicht.</p>
+
+<h2 id="memory-lines">FAIB Memory Lines</h2>
+<p><b>Die Frage dahinter:</b> Wo treffen sich alte Trends heute und morgen?</p>
+<h3>All oder Unbroken</h3>
+<table><tr><th>Lines counted</th><th>Was gezählt wird</th><th>Was Sie sehen</th></tr>
+<tr><td>All</td><td>jede Linie, auch längst gebrochene</td><td>das ganze Gedächtnis: breite Bereiche, in denen sich alte und neue Trends bündeln</td></tr>
+<tr><td>Unbroken</td><td>nur Linien, die noch nicht gebrochen sind</td><td>die aktive Struktur: grüne Fächer unter dem Preis (Unterstützung noch gültig), rote darüber (Widerstand noch gültig); scharfe Kanten, wo eine Linie endet</td></tr></table>
+<div class="grid"><figure><img src="../../img/al.jpg" alt="Memory Lines All"><figcaption>MNQ, „All“: das ganze Gedächtnis.</figcaption></figure><figure><img src="../../img/u.jpg" alt="Memory Lines Unbroken"><figcaption>Gleicher Ausschnitt, „Unbroken“: nur gültige Linien.</figcaption></figure></div>
+<p><b>Tipp:</b> den Indikator zweimal einfügen – einmal „All“ mit geringer Deckkraft als Hintergrund, einmal „Unbroken“ kräftiger darüber.</p>
+<figure><img src="../../img/btc.jpg" alt="Bitcoin Memory Lines Unbroken mit 100-Tage-Projektion"><figcaption>Bitcoin 2019 – Dez. 2026, Unbroken, Look ahead 2400 Stunden (100 Tage).</figcaption></figure>
+<h3>Die Farben als Kontext lesen: Balance und Imbalance</h3>
+<p>Memory Lines liest man am besten als Kontext – eine Landkarte des Geländes, kein Auslöser. Im Modus Direction wird jede Zelle danach gefärbt, welche Trendlinien in ihr überwiegen:</p>
+<ul>
+<li><strong>Gelb = Balance-Zone.</strong> Steigende und fallende Linien sind etwa gleich stark. Keine Seite hat das Gedächtnis auf ihrer Seite – hier pendelt der Markt gern hin und her.</li>
+<li><strong>Klar grün oder rot = Imbalance-Zone.</strong> Das Gedächtnis ist einseitig: überwiegend steigende Linien (grün) oder überwiegend fallende (rot). Läuft der Preis durch so einen Bereich, bewegt er sich meist mit weniger Hin und Her.</li>
+<li><strong>Dunkle Lücken = kein Gedächtnis.</strong> Wenige oder keine Linien – freier Raum.</li>
+</ul>
+<p>Die Farben zeigen die Struktur, wie sie jetzt steht – nur aus bestätigten Wendepunkten gebaut, nichts wird nachträglich neu berechnet oder übermalt. Sie beschreiben das Gedächtnis des Marktes, keine Prognose. Nutzen Sie sie zusammen mit Ihren eigenen Einstiegen und Marken.</p>
+<figure><img src="../../img/bal.jpg" alt="MNQ Memory Lines: gelbe Balance-Zone um den Preis, grüne und rote Imbalance darüber und darunter"><figcaption>MNQ: Der Preis bewegt sich in der gelben Balance-Zone, darüber grüne, darunter rote Imbalance.</figcaption></figure>
+<h3>Eine Woche im Replay – Tag für Tag</h3>
+<p>Gold-Futures, 5 Min, von Fr 04.12. bis Fr 11.12.2026, aufgenommen im ATAS-Replay. Jedes Bild zeigt nur, was zu diesem Zeitpunkt bekannt war – nichts Späteres fließt ein. Achten Sie darauf, wie die gelben und grünen Bereiche schon da sind, bevor der Preis ankommt.</p>
+<div class="woche"><figure><img id="gw_img" src="../../img/gw1.jpg" alt="Gold Memory Lines Replay, Tag 1"></figure>
+<div class="wsteu"><button id="gw_zur" aria-label="Vorheriger Tag">‹</button><input type="range" id="gw_r" min="1" max="6" step="1" value="1" aria-label="Tag"><button id="gw_vor" aria-label="Nächster Tag">›</button></div>
+<p class="wtxt"><b id="gw_tag"></b> – <span id="gw_txt"></span></p><span class="auto" id="gw_auto">läuft automatisch · Klick oder Ziehen hält an</span></div>
+<script>
+(function(){var T=[["Fr 04.12., 23:00", "Ausgangslage. Der Preis ist aus dem Roten ins Grüne gestiegen. Rechts projizieren die Linien schon ein gelbes Balance-Band bei etwa 3.690–3.790."], ["Mo 07.12.", "Der Preis läuft seitwärts genau auf dem projizierten gelben Band. Das Band läuft weiter voraus."], ["Di 08.12.", "Der Preis pendelt im gelben Balance-Band – hin und her, keine Seite hat das Gedächtnis auf ihrer Seite."], ["Mi 09.12.", "Ein kurzer Ausreißer nach oben aus dem Band, dann sofort wieder zurück."], ["Do 10.12.", "Der Preis fällt durch das gelbe Band zu dessen unterem Rand bei etwa 3.700 – ein Bereich, der schon Tage vorher sichtbar war."], ["Fr 11.12., 23:00", "Der untere Rand hält bei etwa 3.690. Der Preis dreht und läuft zurück ins Balance-Band."]],i=1,fix=false,img=document.getElementById('gw_img'),r=document.getElementById('gw_r');
+for(var k=2;k<=6;k++){new Image().src='../../img/gw'+k+'.jpg';}
+function zeig(n){i=n;r.value=n;img.style.opacity=0;setTimeout(function(){img.src='../../img/gw'+n+'.jpg';img.alt='Gold Memory Lines Replay, Tag '+n;img.style.opacity=1;},200);
+document.getElementById('gw_tag').textContent=T[n-1][0];document.getElementById('gw_txt').textContent=T[n-1][1];}
+function stopp(){fix=true;document.getElementById('gw_auto').textContent='';}
+document.getElementById('gw_zur').onclick=function(){stopp();zeig(i>1?i-1:6);};
+document.getElementById('gw_vor').onclick=function(){stopp();zeig(i<6?i+1:1);};
+r.oninput=function(){stopp();zeig(+r.value);};
+zeig(1);var ruhig=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();}})();
+</script>
+<p class="note">Statistische Prüfung (MNQ, historische Daten): Bündel der Memory Lines zogen spätere Wendepunkte deutlich häufiger an als Zufall, bestätigt in zwei getrennten Zeiträumen. Vergangene Ergebnisse sind keine Garantie.</p>
+
+<h2 id="memory-zones">FAIB Memory Zones</h2>
+<p><b>Die Frage dahinter:</b> Wo hat der Markt früher gedreht?</p>
+<figure><img src="../../img/btczl.jpg" alt="Bitcoin 2019 bis 2026 mit FAIB Memory Lines und Memory Zones"><figcaption>Bitcoin-Futures 2019 – Dez. 2026: Memory Lines (Unbroken, 100-Tage-Projektion) und Memory Zones zusammen.</figcaption></figure>
+<h3>Swing, Hit und Grid</h3>
+<ul><li><b>Swing size</b> – welche Wenden zählen (wie weit der Preis gegenlaufen muss).</li><li><b>Hit width</b> – wie genau der Markt eine alte Wende wiederfinden muss.</li><li><b>Grid height</b> – wie fein die Bänder gezeichnet werden.</li></ul>
+<figure><img src="../../img/b5.png" alt="Swing size klein gegen groß"><figcaption>Kleine Swing size = viele Wendepunkte; große = nur große Wenden.</figcaption></figure>
+<figure><img src="../../img/b4.png" alt="Grid gegen Hit width"><figcaption>Grid = 2 × Hit → scharfe, getrennte Bänder. Grid = ½ × Hit → weiche, überlappende Zonen.</figcaption></figure>
+<p class="note">Memory Zones sind eine Lesehilfe: In unseren Tests fielen die waagrechten Niveaus in einem Zeitraum auf, wurden in einem zweiten aber nicht bestätigt.</p>
+<h3>Druck vom Preis aus</h3>
+<p>Memory Zones messen auch, wie das Gedächtnis um den aktuellen Preis verteilt ist. Die Zonen über dem Preis wirken als Decke (Ceiling), die darunter als Boden (Floor). Beide werden als Anteil neben dem Preis angezeigt.</p>
+<p>Die Druck-Matrix unter dem Chart zeigt diese Verteilung über die Zeit – je eine Zeile für die nächsten 1, 2, 3, 5 und 10 Bänder und für alle Bänder. Grün = mehr Gedächtnis unten (Boden), rot = mehr oben (Decke). Die kurzen Zeilen drehen schnell, „all“ zeigt das größere Bild. Rechts: die Werte jetzt am Preis.</p>
+<figure><img src="../../img/druck.jpg" alt="MNQ Memory Zones mit Ceiling-/Floor-Anteil und Druck-Matrix unter dem Chart"><figcaption>MNQ, mehrere Wochen: Memory Zones mit Ceiling-/Floor-Anteil am Preis und der Druck-Matrix unter dem Chart.</figcaption></figure>
+<p class="note">Reine Struktur: Der Druck wird nur aus den Zonen berechnet, also aus dem Preis. Kontext, kein Signal.</p>
+
+<h2 id="settings">Einstellungen</h2>
+<p>Ganz oben: <b>Settings mode</b>. <b>Simple</b> stellt alles automatisch für jeden Markt ein. <b>Professional</b> zeigt alle Feineinstellungen.</p>
+<table><tr><th>Frage</th><th>Einstellung</th></tr>
+<tr><td>Wie viel Gedächtnis gebe ich dem Markt?</td><td>Lookback (und wie viele Tage der Chart geladen hat)</td></tr>
+<tr><td>Wie weit schaue ich in die Zukunft?</td><td>Look ahead (Lines)</td></tr>
+<tr><td>Welche Trends / Wenden zählen?</td><td>Detail level / Swing size</td></tr>
+<tr><td>Wie genau muss der Markt eine alte Spur wiederfinden?</td><td>Hit width</td></tr>
+<tr><td>Wie fein wird gezeichnet?</td><td>Grid height / Grid width</td></tr>
+<tr><td>Ganzes Gedächtnis oder nur, was noch gilt?</td><td>Lines counted: All / Unbroken</td></tr>
+<tr><td>Nur die stärksten Stellen?</td><td>Show strongest / Threshold</td></tr></table>
+<h3>Performance</h3>
+<ul><li>Grid width (Lines): mindestens 3 Kerzen pro Spalte. Beispiel: 15 Min im 15-Min-Chart = 1 Kerze → langsam; 75 Min im 5-Min-Chart → flüssig.</li><li>Lookback bis 60 Tage läuft flüssig, darüber spürbar schwerer.</li><li>Lange Historie (Jahre): „Unbroken“ nutzen – viel leichter als „All“.</li><li>Faustregel: langer Lookback = grobes Raster, kurzer Lookback = feines Raster.</li></ul>
+
+<h2 id="examples">Beispiele</h2>
+<table><tr><th>Ziel</th><th>Chart</th><th>Lookback</th><th>Grid width (Lines)</th><th>Swing</th><th>Look ahead</th></tr>
+<tr><td>Letzter Zyklus (Daytrader)</td><td>1 Min</td><td>5–10 Tage</td><td>5 Min</td><td>64–128</td><td>2 h</td></tr>
+<tr><td>Intraday-Standard</td><td>1 / 5 Min</td><td>20 Tage</td><td>15 Min (1 Min) · 75 Min (5 Min)</td><td>128</td><td>4 h</td></tr>
+<tr><td>Mehrtagesblick</td><td>15 Min</td><td>30–60 Tage</td><td>45–75 Min</td><td>256</td><td>1 Tag</td></tr>
+<tr><td>Großes Bild</td><td>15 Min / 1 h</td><td>60–300 Tage</td><td>2–4 h</td><td>512+</td><td>mehrere Tage</td></tr></table>
+<h3>Jeder Charttyp</h3>
+<p>Beide Indikatoren nutzen reine Preisstruktur – Wendepunkte und was daraus folgt, sonst nichts. Deshalb funktionieren sie auf Sekunden-, Minuten- und Range-Charts gleichermaßen. Einstellungen wie Lookback, Grid width und Look ahead sind in Zeit angegeben; auf Range- oder Sekundencharts passen Sie sie an das Tempo Ihrer Balken an. Wie bei jedem Werkzeug prägen die Einstellungen, was Sie sehen – wählen Sie sie passend zu Ihrer Handelsweise.</p>
+<figure><img src="../../img/sek.jpg" alt="MNQ-Sekundenchart mit FAIB Memory Lines, Memory Zones und Druck-Matrix"><figcaption>MNQ im Sekundenchart: Memory Lines und Memory Zones mit Ceiling-/Floor-Anteil und Druck-Matrix.</figcaption></figure>
+
+<h2>Hinweis</h2>
+<p class="note">FAIB-Indikatoren sind Entscheidungshilfen, keine Signale. Sie zeigen, WO Märkte oft reagieren, nicht WOHIN sie laufen. Sie sind keine Anlage-, Finanz- oder Handelsberatung. Alle Entscheidungen treffen Sie selbst.</p>
+</main>
+<footer>© 2026 Antonio Faraone · Faraone Fractal Solutions · <a href="../../impressum.html">Impressum</a> · <a href="../../datenschutz.html">Datenschutz</a></footer>
+</body></html>
