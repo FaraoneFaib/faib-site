@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build FAIB with us – request an indicator · Faraone Fractal Solutions</title><meta name="description" content="Community: request a FAIB indicator or submit a spec. Describe your problem or the missing signal – with a screenshot. If we build your idea, you get 2 months free.">
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><nav><b><a href="../index.html" style="color:var(--tx);text-decoration:none"><img src="../img/logo_mark.png" alt="" style="height:22px;vertical-align:middle;margin-right:8px">Faraone Fractal Solutions</a></b><a href="../index.html">Home</a><a href="../impressum.html">Impressum</a><span class="lang"><a href="index.html" class="akt">EN</a> | <a href="../de/wunsch/index.html">DE</a></span></nav>
+<div class="hero"><h1>Build FAIB with us – request an indicator</h1>
+<p class="hook" style="font-size:1.1em;font-weight:600;color:var(--gr);margin:2px 0 10px">Which signal are you missing? Where does your decision stall?</p>
+<p>We build indicators for the levels of a trading decision – <b>market state, context, execution</b> (series 1–3), in FAIB style: from price, fractal, nothing repainted. Tell us <b>where your problem is</b>, which <b>signal you're missing</b>, or submit a finished <b>spec</b>. A screenshot helps a lot.</p>
+<p style="font-weight:600;color:var(--gr)">If we build your idea, you get <b>2 months free</b>.</p></div></header>
+<main>
+<section style="margin-top:8px"><div class="card">
+<form id="wunschform" action="https://script.google.com/macros/s/AKfycbxyXyAs3QA3iXbT4O_UNr-ti4br6YAPmwr5GKbvhvHMvHLyOgp8getZvS4cddEtWn-p2w/exec" method="post" target="_blank">
+<input type="hidden" name="lang" value="en">
+<input type="hidden" name="form" value="wunsch">
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+<label style="display:block;margin:0 0 6px;font-weight:600">Your problem, wish or spec</label>
+<textarea name="beschreibung" required maxlength="4000" rows="6" placeholder="Describe the situation: what do you want to see? Which signal is missing? When do you make which decision? The more concrete, the better." style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit"></textarea>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+<label style="flex:1;min-width:180px">Type<br><select name="art" style="width:100%;margin-top:4px;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit"><option>Wish / idea</option><option>Finished spec</option></select></label>
+<label style="flex:1;min-width:180px">Level<br><select name="stufe" style="width:100%;margin-top:4px;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit"><option>1 · Market state</option><option>2 · Context</option><option>3 · Execution</option><option>4 · Risk</option><option>5 · Scaling</option></select></label>
+</div>
+<label style="display:block;margin:12px 0 6px;font-weight:600">Screenshots (optional, up to 3, max 4 MB each)</label>
+<input type="file" id="bilder" accept="image/*" multiple style="width:100%;color:var(--tx)">
+<label style="display:block;margin:12px 0 6px;font-weight:600">Your e-mail</label>
+<input type="email" name="email" required maxlength="200" placeholder="E-mail for our reply" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit">
+<button type="submit" style="margin-top:16px;padding:12px 24px;border:0;border-radius:10px;background:var(--gr);color:#0f131c;font:inherit;font-weight:700;cursor:pointer">Send idea</button>
+<p class="note" style="margin-top:12px">By submitting you allow us to implement the idea freely; no claim to implementation or compensation arises. We use your e-mail only to reply. Details: <a href="../datenschutz.html">Privacy</a>.</p>
+</form>
+</div></section>
+</main>
+<footer>© 2026 Antonio Faraone · Faraone Fractal Solutions · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a> · <a href="../agb.html">AGB</a> · <a href="../widerruf.html">Widerruf</a></footer>
+<script>
+(function(){
+  var F=document.getElementById('wunschform'), FILES=document.getElementById('bilder');
+  var MAXMB=4, MAXN=3, bereit=false;
+  F.addEventListener('submit', function(ev){
+    if(bereit) return;
+    ev.preventDefault();
+    var files=Array.prototype.slice.call(FILES.files||[]);
+    if(files.length>MAXN){ alert("Please no more than 3 images."); return; }
+    for(var i=0;i<files.length;i++){ if(files[i].size>MAXMB*1024*1024){ alert("One image is larger than 4 MB."); return; } }
+    Promise.all(files.map(function(f){ return new Promise(function(res,rej){ var r=new FileReader(); r.onload=function(){res({name:f.name,data:r.result});}; r.onerror=rej; r.readAsDataURL(f); }); }))
+    .then(function(list){ list.forEach(function(it,i){ add('bild'+i,it.data); add('bildname'+i,it.name); }); bereit=true; F.submit(); })
+    .catch(function(){ alert("Images could not be read."); });
+  });
+  function add(n,v){ var h=document.createElement('input'); h.type='hidden'; h.name=n; h.value=v; F.appendChild(h); }
+})();
+</script>
+</body></html>
