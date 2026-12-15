@@ -86,10 +86,23 @@
 <tr><td>Colors</td><td>Long and short colors, opacity, strip height.</td></tr></table>
 
 
-<h2>Access</h2>
-<p>FAIB Fractal State is delivered through ATAS as a module – you only need your ATAS account e-mail. Early access and prices on request: <a href="../impressum.html">contact</a>.</p>
+<h2 id="abo">Subscribe</h2>
+<div class="card">
+<p>FAIB Fractal State as a module in your ATAS account. Secure payment via Paddle, monthly or yearly – cancel anytime.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 2px">
+<button type="button" onclick="faibBuy('state_month')" style="padding:12px 20px;border:0;border-radius:10px;background:var(--gr);color:#0f131c;font:inherit;font-weight:700;cursor:pointer">Monthly · 23 €</button>
+<button type="button" onclick="faibBuy('state_year')" style="padding:12px 20px;border:1px solid var(--gr);border-radius:10px;background:transparent;color:var(--gr);font:inherit;font-weight:700;cursor:pointer">Yearly · 249 € <span style="font-weight:400;opacity:.75">(save 27 €)</span></button>
+</div>
+<p class="note" style="margin-top:12px"><b>Or get all three in the bundle:</b>
+<button type="button" onclick="faibBuy('bundle_month')" style="margin:4px 4px 0 6px;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle monthly · 59 €</button>
+<button type="button" onclick="faibBuy('bundle_year')" style="margin:4px 0 0;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle yearly · 589 €</button>
+</p>
+<p class="note">After purchase the module is unlocked automatically for your purchase e-mail in ATAS – restart ATAS → "My modules". Questions? <a href="../impressum.html">contact</a>.</p>
+</div>
 <h2>Disclaimer</h2>
 <p class="note">FAIB indicators are decision aids, not signals. They are no investment, financial or trading advice. All decisions are your own.</p>
 </main>
 <footer>© 2026 Antonio Faraone · Faraone Fractal Solutions · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a> · <a href="../agb.html">AGB</a> · <a href="../widerruf.html">Widerruf</a></footer>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="../checkout.js" defer></script>
 <script src="../lightbox.js" defer></script></body></html>
