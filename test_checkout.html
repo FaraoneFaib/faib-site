@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAIB Checkout-Test (Sandbox)</title>
+<style>
+body{margin:0;background:#0f131c;color:#e6e9ef;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.k{max-width:520px;background:#161c28;border:1px solid #263042;border-radius:12px;padding:28px}
+h1{font-size:20px;margin:0 0 6px}p{color:#8a94a6;margin:0 0 18px}
+button{display:block;width:100%;margin:10px 0;padding:14px 16px;border:0;border-radius:10px;background:#26c88c;color:#06231a;font-weight:700;font-size:16px;cursor:pointer}
+button.alt{background:#2a3446;color:#e6e9ef}
+small{color:#5a6577}
+</style>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script></head>
+<body>
+<div class="k">
+<h1>FAIB Checkout-Test</h1>
+<p>Sandbox · FAIB Fractal State. Zum Testen Paddle-Testkarte 4242 4242 4242 4242, Ablauf z.&nbsp;B. 12/30, CVC 100, frische E-Mail.</p>
+<button onclick="buy('pri_01m9x39cww2cdxs3r3hqyd0x57')">Fractal State · Monatlich 23 €</button>
+<button class="alt" onclick="buy('pri_01m9x3a0t6beatf2j4epsdgt2w')">Fractal State · Jährlich 249 €</button>
+<small>Test-Umgebung. Es wird kein echtes Geld abgebucht.</small>
+</div>
+<script>
+  Paddle.Environment.set('sandbox');
+  Paddle.Initialize({ token: 'test_b5b5554d33260363bf6089d1ff5' });
+  function buy(priceId){ Paddle.Checkout.open({ items: [{ priceId: priceId, quantity: 1 }] }); }
+</script>
+</body></html>
