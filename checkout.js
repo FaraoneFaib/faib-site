@@ -38,6 +38,8 @@
   };
 
   var active = CFG[PADDLE_ENV] || CFG.sandbox;
+  window.FAIB_ENV = PADDLE_ENV;
+  window.FAIB_PRICE_IDS = active.prices;   // key -> priceId, von prices.js genutzt
   if (typeof Paddle === 'undefined') { console.error('Paddle.js nicht geladen'); return; }
   if (PADDLE_ENV === 'sandbox') Paddle.Environment.set('sandbox');
   Paddle.Initialize({ token: active.token });
@@ -45,4 +47,5 @@
     var id = active.prices[key];
     if (id) Paddle.Checkout.open({ items: [{ priceId: id, quantity: 1 }] });
   };
+  window.dispatchEvent(new Event('faib:paddle-ready'));
 })();

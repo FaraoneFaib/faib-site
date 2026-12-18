@@ -138,12 +138,12 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <p style="margin-top:0;padding:10px 12px;border:1px solid var(--gr);border-radius:8px;background:rgba(38,200,140,.08)"><b>Try it free for 30 days – no credit card.</b> You can buy anytime afterwards. <a href="#test">→ Start free trial</a></p>
 <p>FAIB Memory Lines & Zones as a module in your ATAS account. Secure payment via Paddle, monthly or yearly – cancel anytime.</p>
 <div style="display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 2px">
-<button type="button" onclick="faibBuy('memory_month')" style="padding:12px 20px;border:0;border-radius:10px;background:var(--gr);color:#0f131c;font:inherit;font-weight:700;cursor:pointer">Monthly · 26 €</button>
-<button type="button" onclick="faibBuy('memory_year')" style="padding:12px 20px;border:1px solid var(--gr);border-radius:10px;background:transparent;color:var(--gr);font:inherit;font-weight:700;cursor:pointer">Yearly · 289 € <span style="font-weight:400;opacity:.75">(save 23 €)</span></button>
+<button type="button" onclick="faibBuy('memory_month')" style="padding:12px 20px;border:0;border-radius:10px;background:var(--gr);color:#0f131c;font:inherit;font-weight:700;cursor:pointer">Monthly · <span data-faib-price="memory_month">26 €</span></button>
+<button type="button" onclick="faibBuy('memory_year')" style="padding:12px 20px;border:1px solid var(--gr);border-radius:10px;background:transparent;color:var(--gr);font:inherit;font-weight:700;cursor:pointer">Yearly · <span data-faib-price="memory_year">289 €</span> <span style="font-weight:400;opacity:.75">(save 23 €)</span></button>
 </div>
 <p class="note" style="margin-top:12px"><b>Or get all three in the bundle:</b>
-<button type="button" onclick="faibBuy('bundle_month')" style="margin:4px 4px 0 6px;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle monthly · 59 €</button>
-<button type="button" onclick="faibBuy('bundle_year')" style="margin:4px 0 0;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle yearly · 589 €</button>
+<button type="button" onclick="faibBuy('bundle_month')" style="margin:4px 4px 0 6px;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle monthly · <span data-faib-price="bundle_month">59 €</span></button>
+<button type="button" onclick="faibBuy('bundle_year')" style="margin:4px 0 0;padding:8px 14px;border:1px solid var(--ln);border-radius:8px;background:transparent;color:var(--tx);font:inherit;font-weight:600;cursor:pointer">Bundle yearly · <span data-faib-price="bundle_year">589 €</span></button>
 </p>
 <p class="note">Included in the bundle: <a href="../state/">Fractal State</a> · <a href="../delta/">Delta Fractal</a> · <a href="../memory/">Memory Lines &amp; Zones</a> — and every new FAIB indicator (Series level 1–3) is included automatically, the price stays the same.</p>
 <p class="note">After purchase the module is unlocked automatically for your purchase e-mail in ATAS – restart ATAS → "My modules". Questions? <a href="../kontakt/index.html">contact</a>.</p>
@@ -154,4 +154,5 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <footer>© 2026 Antonio Faraone · Faraone Fractal Solutions · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a> · <a href="../agb.html">AGB</a> · <a href="../widerruf.html">Widerruf</a></footer>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <script src="../checkout.js" defer></script>
+<script src="../prices.js" defer></script>
 <script src="../lightbox.js" defer></script></body></html>
