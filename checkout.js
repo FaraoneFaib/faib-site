@@ -10,6 +10,8 @@
     delta_year:   'pri_01m9x37nncm8g4cthk5z57kkwz',
     memory_month: 'pri_01m9x34gz2ne89tdk2xwf3w7fr',
     memory_year:  'pri_01m9x32yq6eeq87cc32na5b27g',
+    correlation_month: 'pri_REPLACE_correlation_month',   // TODO: in Paddle anlegen + echte Price-ID eintragen
+    correlation_year:  'pri_REPLACE_correlation_year',    // TODO: in Paddle anlegen + echte Price-ID eintragen
     bundle_month: 'pri_01m9x2wpbeypkd6wvh5ez578xs',
     bundle_year:  'pri_01m9x2z5r2199dhm8zx7vdjhgd'
   };
