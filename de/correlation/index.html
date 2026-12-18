@@ -30,6 +30,8 @@
 </section>
 
 <figure><img src="../../img/cor_overview.jpg" alt="FAIB Correlation auf Micro-Nasdaq: Preis, Korb-Linie, die fünf Märkte, Meter und Korrelation über die Zeit"><figcaption>Alles in einem Panel unter deinem Chart: der Korb als Linie, die fünf Märkte nebeneinander, das Gesamt-Meter und die Korrelation über die Zeit. Hier Micro-Nasdaq (MNQ) als Basis gegen MES, Russell, Bitcoin und Micro-Dow.</figcaption></figure>
+<video class="vid" autoplay muted loop playsinline preload="metadata" poster="../../img/cor-bars.jpg"><source src="../../img/cor-bars.mp4" type="video/mp4"></video>
+<p class="leg">Live: das Gesamt-Meter und der Balken und Prozentwert je Markt aktualisieren sich, während sich die Märkte bewegen – wie sie gerade zueinander laufen.</p>
 
 <h2 id="why">Warum Korrelation auf deinem Chart?</h2>
 <div class="grid">
@@ -50,7 +52,14 @@
 <li><b>Farbe je Markt</b> – jeder Markt behält seine Farbe über alle Ansichten, das Auge folgt ihm überall.</li>
 </ul></div></div>
 
-<figure><img src="../../img/cor_basket.jpg" alt="MNQ gegen Korb als eine Linie mit dem Urteil zusammenlaufend"><figcaption>Der Korb als einzelne Linie neben deinem Markt, mit klarem Urteil: hier <b>r = 0,67 · zusammenlaufend</b>. Farbe zeigt, wo beide übereinstimmen und wo sie auseinanderlaufen.</figcaption></figure>
+<h3 style="margin-top:28px">Der Korb als eine Linie – korreliert oder abgekoppelt</h3>
+<p>Der ganze Korb wird auf eine einzige Linie neben deinem Markt verdichtet. Zwei Farben ziehen sich durch <b>jede</b> Ansicht: <b style="color:var(--gr)">blau = korreliert</b> mit deinem Chart, <b style="color:var(--ye)">gelb = korreliert nicht</b>. Der Marker am Ende der Linie sagt es auf einen Blick: ein <b>blauer Pfeil (▲)</b> = korreliert weiter, ein <b>gelbes Ausrufezeichen/Dreieck (△)</b> = gerade abgekoppelt.</p>
+<figure><img src="../../img/cor_basket.jpg" alt="MNQ gegen Korb, r=0,67 zusammenlaufend, blauer Pfeil"><figcaption><b>r = 0,67 · zusammenlaufend</b> – blaue Linie, blauer Pfeil: der Korb läuft weiter mit deinem Chart.</figcaption></figure>
+<figure><img src="../../img/cor_basket_loose.jpg" alt="MNQ gegen Korb, r=0,63 lockert sich, gelbes Warnzeichen"><figcaption><b>r = 0,63 · lockert sich</b> – mehr Gelb in der Linie und ein gelbes Warnzeichen am Ende: die Kopplung wird schwächer.</figcaption></figure>
+<div class="grid">
+<figure><img src="../../img/cor_mark_corr.jpg" alt="Blauer Pfeil-Marker – korreliert"><figcaption>▲ blau – korreliert.</figcaption></figure>
+<figure><img src="../../img/cor_mark_decoup.jpg" alt="Gelbes Warnzeichen-Marker – abgekoppelt"><figcaption>△ gelb – abgekoppelt.</figcaption></figure>
+</div>
 
 <h2 id="together">Alle Märkte zusammen – oder einer bricht aus</h2>
 <p>Zwei Ansichten machen Gleichlauf und Divergenz offensichtlich. Normiert liegen alle Märkte auf einer Skala, so siehst du den Gleichlauf. Über die Zeit läuft jeder Markt als eigene Linie zwischen +1 und −1 – fällt eine Linie, während die anderen oben bleiben, macht dieser Markt gerade sein eigenes Ding.</p>
@@ -58,6 +67,13 @@
 <figure><img src="../../img/cor_lines.jpg" alt="Die fünf Märkte normiert auf einer Skala"><figcaption>Normiert: MNQ, MES, Russell, Bitcoin und Micro-Dow auf einer Skala – Bitcoin (pink) schwingt am stärksten und bricht aus, die Index-Futures bleiben eng.</figcaption></figure>
 <figure><img src="../../img/cor_rolling.jpg" alt="Korrelation jedes Marktes gegen deinen Chart über die Zeit, zwischen +1 und -1"><figcaption>Korrelation über die Zeit: jeder Markt gegen deinen Chart. Fällt die pinke Linie (Bitcoin) Richtung 0, während die anderen nahe +1 bleiben, haben sich Korb und dein Markt teilweise entkoppelt.</figcaption></figure>
 </div>
+
+<p class="note">In jeder Ansicht gelten dieselben zwei Farben: <b>blau = korreliert</b> mit deinem Chart, <b>gelb = korreliert nicht</b>. Egal wohin du schaust – Linie, Korb oder Meter – die Farbe sagt dir schon, wer mit dir läuft.</p>
+
+<h2 id="mouse">Zeitreise mit der Maus</h2>
+<p>Fahre mit der Maus über den Chart, und das Meter, die Balken und der Prozentwert je Markt springen genau auf diesen Moment – gerechnet nur mit den Daten bis dahin, ohne Blick in die Zukunft. Scrolle durch den Tag zurück und sieh, wann ein Markt in die Bewegung kam oder ausstieg, suche, wo eine Korrektur in der Korrelation saß, und kalibriere das Fenster danach, wie sich deine Märkte tatsächlich verhalten haben.</p>
+<video class="vid" autoplay muted loop playsinline preload="metadata" poster="../../img/cor-timetravel.jpg"><source src="../../img/cor-timetravel.mp4" type="video/mp4"></video>
+<p class="leg">Maus über den Chart: die Balken und der Prozentwert je Markt ändern sich mit der Zeit – zum Analysieren und zum Kalibrieren des Fensters.</p>
 
 <h2 id="views">Ansichten – nimm, was du brauchst</h2>
 <div class="grid">
@@ -96,7 +112,7 @@
 <li><b>Rückblick</b> – aus (alles), die letzten N Handelstage oder die letzten N Bars.</li>
 <li><b>Abdeckung</b> – zeigt Bars und Handelstage je Markt und das gemeinsame Minimum, damit du einen echten niedrigen Wert von einem Dünne-Daten-Wert unterscheidest.</li>
 </ul></div></div>
-<p class="note">Ein kurzes Fenster kann eine hohe Korrelation zeigen, die nicht hält – prüfe sie immer gegen ein längeres Fenster und die Abdeckung. Krypto läuft 24/7, Futures haben Sessions, daher entscheiden Abgleich und Abdeckung, wie fair zwei Märkte verglichen werden. Wie alle FAIB-Indikatoren läuft es auf jedem Charttyp und braucht einmal eine Kalibrierung auf deine Märkte und deinen Handelsstil.</p>
+<p class="note">Das Fenster ist eine <b>rollierende</b> Einstellung – du wählst, wie schnell oder langsam es reagiert. Es gibt keinen einen „richtigen" Wert und keinen heiligen Gral: stell es auf dein Tempo und deinen Stil ein, das liegt bei dir. Das Werkzeug zeigt ehrlich, was die Märkte tun; was du daraus machst, bleibt deine Entscheidung. Ein kurzes Fenster kann eine hohe Korrelation zeigen, die nicht hält – prüfe sie gegen ein längeres Fenster und die Abdeckung. Krypto läuft 24/7, Futures haben Sessions, daher entscheiden Abgleich und Abdeckung, wie fair zwei Märkte verglichen werden. Wie alle FAIB-Indikatoren läuft es auf jedem Charttyp und braucht einmal eine Kalibrierung auf deine Märkte und deinen Handelsstil.</p>
 
 <h2 id="reading">So liest du es</h2>
 <div class="grid">

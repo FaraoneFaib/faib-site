@@ -30,6 +30,8 @@
 </section>
 
 <figure><img src="../img/cor_overview.jpg" alt="FAIB Correlation on Micro Nasdaq: price, basket line, the five markets, meter and correlation over time"><figcaption>Everything in one panel below your chart: the basket as a line, the five markets side by side, the overall meter, and correlation over time. Here Micro Nasdaq (MNQ) as the baseline against MES, Russell, Bitcoin and Micro Dow.</figcaption></figure>
+<video class="vid" autoplay muted loop playsinline preload="metadata" poster="../img/cor-bars.jpg"><source src="../img/cor-bars.mp4" type="video/mp4"></video>
+<p class="leg">Live: the overall meter and the bar and percent per market update as the markets move – how they run against each other right now.</p>
 
 <h2 id="why">Why correlation on your chart?</h2>
 <div class="grid">
@@ -50,7 +52,14 @@
 <li><b>Colour per market</b> – each market keeps its colour across every view, so the eye follows it everywhere.</li>
 </ul></div></div>
 
-<figure><img src="../img/cor_basket.jpg" alt="MNQ vs basket as one line with the verdict running together"><figcaption>The basket as a single line next to your market, with a plain verdict: here <b>r = 0.67 · running together</b>. Colour marks where the two agree and where they drift apart.</figcaption></figure>
+<h3 style="margin-top:28px">The basket as one line – correlating or decoupled</h3>
+<p>The whole basket is condensed into a single line next to your market. Two colours run through <b>every</b> view: <b style="color:var(--gr)">blue = correlating</b> with your chart, <b style="color:var(--ye)">yellow = not correlating</b>. The marker at the end of the line says it at a glance: a <b>blue arrow (▲)</b> = still correlating, a <b>yellow warning (△)</b> = decoupled right now.</p>
+<figure><img src="../img/cor_basket.jpg" alt="MNQ vs basket, r=0.67 running together, blue arrow"><figcaption><b>r = 0.67 · running together</b> – blue line, blue arrow: the basket still runs with your chart.</figcaption></figure>
+<figure><img src="../img/cor_basket_loose.jpg" alt="MNQ vs basket, r=0.63 loosening, yellow warning"><figcaption><b>r = 0.63 · loosening</b> – more yellow in the line and a yellow warning at the end: the link is weakening.</figcaption></figure>
+<div class="grid">
+<figure><img src="../img/cor_mark_corr.jpg" alt="Blue arrow end marker – correlating"><figcaption>▲ blue – correlating.</figcaption></figure>
+<figure><img src="../img/cor_mark_decoup.jpg" alt="Yellow warning end marker – decoupled"><figcaption>△ yellow – decoupled.</figcaption></figure>
+</div>
 
 <h2 id="together">All markets together – or one breaking away</h2>
 <p>Two views make convergence and divergence obvious. Normalized, all markets sit on one scale, so you can watch the moves line up. Over time, each market runs as its own line between +1 and −1 – when a line dips while the others stay high, that market is doing its own thing.</p>
@@ -58,6 +67,13 @@
 <figure><img src="../img/cor_lines.jpg" alt="The five markets normalized on one scale"><figcaption>Normalized: MNQ, MES, Russell, Bitcoin and Micro Dow on one scale – Bitcoin (pink) swings the most and breaks away, the index futures stay tight.</figcaption></figure>
 <figure><img src="../img/cor_rolling.jpg" alt="Correlation of each market vs your chart over time, between +1 and -1"><figcaption>Correlation over time: each market vs your chart. When the pink line (Bitcoin) drops toward 0 while the others hold near +1, the basket and your market have partly decoupled.</figcaption></figure>
 </div>
+
+<p class="note">In every view the same two colours apply: <b>blue = correlating</b> with your chart, <b>yellow = not correlating</b>. So wherever you look – line, basket or meter – the colour already tells you who is with you.</p>
+
+<h2 id="mouse">Time travel with the mouse</h2>
+<p>Move the mouse across the chart and the meter, the bars and the percent per market jump to exactly that moment – calculated only with the data up to it, no look into the future. Scroll back through the day to see when a market joined the move or dropped out, look for where a correction sat in the correlation, and calibrate the window to how your markets actually behaved.</p>
+<video class="vid" autoplay muted loop playsinline preload="metadata" poster="../img/cor-timetravel.jpg"><source src="../img/cor-timetravel.mp4" type="video/mp4"></video>
+<p class="leg">Mouse over the chart: the bars and the percent per market change with time – for analysis and for calibrating the window.</p>
 
 <h2 id="views">Views – pick what you need</h2>
 <div class="grid">
@@ -96,7 +112,7 @@
 <li><b>Look-back</b> – off (all), the last N trading days, or the last N bars.</li>
 <li><b>Coverage</b> – shows bars and trading days per market and the common minimum, so you can tell a real low reading from a thin-data one.</li>
 </ul></div></div>
-<p class="note">A short window can show a high correlation that does not hold – always check it against a longer window and the coverage. Crypto trades 24/7 while futures have sessions, so alignment and coverage decide how fairly two markets are compared. Like all FAIB indicators it works on any chart type and needs a one-time calibration to your own markets and trading style.</p>
+<p class="note">The window is a <b>rolling</b> setting – you choose how fast or slow it reacts. There is no single “correct” value and no holy grail: set it to your own pace and style, that part is on you. The tool shows honestly what the markets are doing; what you make of it stays your decision. A short window can show a high correlation that does not hold – check it against a longer window and the coverage. Crypto trades 24/7 while futures have sessions, so alignment and coverage decide how fairly two markets are compared. Like all FAIB indicators it works on any chart type and needs a one-time calibration to your own markets and trading style.</p>
 
 <h2 id="reading">How to read it</h2>
 <div class="grid">
