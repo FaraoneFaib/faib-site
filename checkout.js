@@ -2,7 +2,7 @@
    >>> GO-LIVE: NUR DIESE EINE ZEILE auf 'production' stellen, sobald die Paddle-
        Konto-Verifizierung freigegeben ist UND die Domain in Paddle freigegeben wurde. <<< */
 (function () {
-  var PADDLE_ENV = 'sandbox';            // 'sandbox'  oder  'production'
+  var PADDLE_ENV = 'production';          // 'sandbox'  oder  'production'
 
   var CFG = {
     sandbox: {
