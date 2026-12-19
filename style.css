@@ -67,3 +67,25 @@ video.vid{width:100%;border-radius:8px;border:1px solid var(--ln);display:block;
 .pbuy.primary{border:0;background:var(--gr);color:#0f131c}
 .abo-foot{background:#1d2433;border-radius:8px;padding:12px 16px;margin-top:16px;font-size:13px;color:var(--mut);text-align:center}
 @media(max-width:700px){.abo-cards{grid-template-columns:1fr}.pcard.feat{margin-top:14px}}
+
+.pbundle{border:1px solid var(--gr);border-radius:12px;background:rgba(38,200,140,.05);padding:22px;margin:16px 0;box-shadow:0 0 40px rgba(38,200,140,.08)}
+.pbundle-badge{display:inline-block;background:var(--gr);color:#08201d;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.pbundle-grid{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:start;margin-top:14px}
+.pbundle-main h3{margin:0 0 8px;font-size:20px}
+.pbundle-side{text-align:right;min-width:230px}
+.pbundle-price{font-size:22px}
+.pbundle-price .u,.modprice .u{color:var(--mut);font-weight:400}
+.pbundle-price .u{font-size:15px}
+.pbundle-save,.modsave{color:var(--mut);font-size:13px;margin:4px 0 12px}
+.pbundle-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.pbundle-btns .pbuy{width:auto;margin-top:0;padding:12px 20px}
+.modgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.modcard{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:18px}
+.modcard h3{margin:0 0 4px;font-size:16px}
+.modsub{color:var(--mut);font-size:13px;margin:0 0 10px}
+.modprice{font-size:19px;margin:2px 0}
+.modprice .u{font-size:14px}
+.modbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.modbtns .pbuy{width:auto;margin-top:0;padding:9px 16px}
+.modmore{margin:12px 0 0;font-size:14px}
+@media(max-width:700px){.pbundle-grid{grid-template-columns:1fr}.pbundle-side{text-align:left;min-width:0}.pbundle-btns{justify-content:flex-start}.modgrid{grid-template-columns:1fr}}
