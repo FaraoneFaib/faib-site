@@ -2,12 +2,32 @@
 <title>Faraone Fractal Solutions – tools that make market structure visible</title>
 <meta name="description" content="Faraone Fractal Solutions develops analysis tools that make the structure and memory of markets visible – built on pure price structure. FAIB Memory Lines & Zones for ATAS.">
 <script>(function(){var h=location.hash;if(["#concept","#memory-lines","#memory-zones","#settings","#examples"].indexOf(h)>=0){location.replace("memory/index.html"+h);}})();</script>
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"><style>
+.hero2{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:40px 0 8px}
+.hero2 .eyebrow{display:inline-block;font-size:12px;letter-spacing:.08em;font-weight:700;color:var(--gr);background:rgba(38,200,140,.1);border:1px solid rgba(38,200,140,.35);padding:5px 12px;border-radius:99px;text-transform:uppercase}
+.hero2 h1{font-size:40px;line-height:1.12;margin:18px 0 14px}
+.hero2 .sub{color:var(--mut);font-size:16px;max-width:30em;margin:0}
+.hero2 .mtf{margin:14px 0 0;padding:10px 14px;border-left:3px solid var(--gr);background:rgba(38,200,140,.07);border-radius:0 8px 8px 0;font-size:14px;color:var(--tx);max-width:34em}
+.hero2 .cta{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 16px}
+.hero2 .cta a{padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.hero2 .cta .primary{background:var(--gr);color:#0f131c}
+.hero2 .cta .ghost{border:1px solid var(--ln);color:var(--tx)}
+.heroviz{position:relative;aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid var(--ln);box-shadow:0 0 60px rgba(38,200,140,.14)}
+.heroviz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.heroviz img.top{animation:herotop 12s ease-in-out infinite}
+@keyframes herotop{0%{opacity:1}42%{opacity:1}54%{opacity:0}96%{opacity:0}100%{opacity:1}}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:24px 0;margin:18px 0 8px}
+.statrow b{display:block;font-size:22px;color:var(--tx)}
+.statrow span{color:var(--mut);font-size:13px}
+@media(max-width:760px){.hero2{grid-template-columns:1fr;gap:26px;padding:24px 0 4px}.hero2 h1{font-size:30px}.heroviz{max-width:400px;margin:0 auto;width:100%}.statrow{grid-template-columns:1fr;gap:14px}}
+@media(prefers-reduced-motion:reduce){.heroviz img.top{animation:none;opacity:1}}
+</style>
+</head><body>
 <header><nav><b><img src="img/logo_mark.png" alt="" style="height:22px;vertical-align:middle;margin-right:8px">Faraone Fractal Solutions</b><a href="#products">Products</a><a href="#approach">Approach</a><a href="insights/index.html">Insights</a><a href="memory/index.html">Memory Lines &amp; Zones</a><a href="state/index.html">Fractal State</a><a href="delta/index.html">Delta Fractal</a><a href="correlation/index.html">Correlation</a><a href="preise/index.html">Pricing</a><a href="impressum.html">Impressum</a><a href="wunsch/index.html">Community</a><a href="kontakt/index.html">Kontakt</a><span class="lang"><a href="index.html" class="akt">EN</a> | <a href="de/index.html">DE</a></span></nav>
-<div class="hero"><h1>Tools that make the structure of markets visible.</h1>
-<p>Markets leave traces – trends, turning points, balance and imbalance. Faraone Fractal Solutions develops analysis tools that make this structure readable, built on price alone.</p>
-<span class="tag">pure price structure</span><span class="tag">any market</span><span class="tag">context, not signals</span><span class="tag">30 days free – no credit card</span></div></header>
+<div class="hero2"><div class="herotext"><span class="eyebrow">Own fractal price engine · for ATAS</span><h1>Market structure on 9 fractal levels — made visible in real time.</h1><p class="sub">No rebuilt standard indicators. No blind signals. A purpose-built fractal price engine — for traders who are done with the one-size-fits-all mush.</p><p class="mtf">9 structure levels at once — the view of 9 timeframes in one chart, without the time lag.</p><div class="cta"><a class="primary" href="state/index.html#test">Try 30 days free →</a><a class="ghost" href="#products">Explore the tools</a></div><span class="tag">pure price structure</span><span class="tag">any market</span><span class="tag">context, not signals</span><span class="tag">no credit card</span></div><div class="heroviz"><img src="img/hero_fans.jpg" alt="FAIB fractal channels: ceiling/floor over a chart"><img class="top" src="img/hero_state.jpg" alt="FAIB Fractal State with level heatmap"></div></div></header>
 <main>
+<div class="statrow"><div><b>9 fractal levels</b><span>simultaneous structural analysis</span></div><div><b>0 % repainting</b><span>only confirmed turning points</span></div><div><b>100 % price-based</b><span>any market &amp; chart type</span></div></div>
+
 <h2 id="products">Products</h2>
 <div class="plattform"><b>Platform: ATAS</b> · currently available as a module for ATAS. Other platforms (e.g. NinjaTrader, TradingView, MetaTrader) on request – <a href="impressum.html">write to us</a>. · No ATAS account yet? <a href="https://atas.net/?rs=oft279935" target="_blank" rel="sponsored noopener">Start free here*</a><br><span style="font-size:12px;color:var(--mut)">* Partner link – we receive a commission, your price does not change.</span></div>
 
