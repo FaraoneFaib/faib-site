@@ -19,7 +19,9 @@
 <label style="flex:1;min-width:180px">Level<br><select name="stufe" style="width:100%;margin-top:4px;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit"><option>1 · Market state</option><option>2 · Context</option><option>3 · Execution</option><option>4 · Risk</option><option>5 · Scaling</option></select></label>
 </div>
 <label style="display:block;margin:12px 0 6px;font-weight:600">Screenshots (optional, up to 3, max 4 MB each)</label>
-<input type="file" id="bilder" accept="image/*" multiple style="width:100%;color:var(--tx)">
+<input type="file" id="bilder" accept="image/*" multiple style="position:absolute;left:-9999px;width:1px;height:1px">
+<label for="bilder" style="display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);cursor:pointer;font:inherit">Choose files</label>
+<span id="bilder_info" class="note" style="margin-left:10px">none selected</span>
 <label style="display:block;margin:12px 0 6px;font-weight:600">Your e-mail</label>
 <input type="email" name="email" required maxlength="200" placeholder="E-mail for our reply" style="width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit">
 <button type="submit" style="margin-top:16px;padding:12px 24px;border:0;border-radius:10px;background:var(--gr);color:#0f131c;font:inherit;font-weight:700;cursor:pointer">Send idea</button>
@@ -32,6 +34,8 @@
 (function(){
   var F=document.getElementById('wunschform'), FILES=document.getElementById('bilder');
   var MAXMB=4, MAXN=3, bereit=false;
+  var INFO=document.getElementById('bilder_info');
+  if(INFO){ FILES.addEventListener('change',function(){var n=FILES.files.length;INFO.textContent=n?(n+' '+(n===1?'file':'files')+' selected'):'none selected';}); }
   F.addEventListener('submit', function(ev){
     if(bereit) return;
     ev.preventDefault();
