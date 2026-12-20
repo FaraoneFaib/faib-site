@@ -110,8 +110,8 @@ video.vid{width:100%;border-radius:8px;border:1px solid var(--ln);display:block;
 @media(max-width:480px){.stufenmap-cols{grid-template-columns:1fr}}
 
 .stufenmap-body{display:grid;grid-template-columns:3fr 2fr;gap:22px;align-items:start}
-.kernbundle{position:relative;border:2px solid var(--gr);border-radius:12px;padding:30px 16px 16px;box-shadow:0 0 44px rgba(38,200,140,.14)}
-.kernbundle-label{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--gr);color:#08201d;border-radius:10px;padding:8px 18px;text-align:center;max-width:94%}
+.kernbundle{position:relative;border:2px solid var(--gr);border-radius:12px;padding:16px;box-shadow:0 0 44px rgba(38,200,140,.14)}
+.kernbundle-label{display:block;width:fit-content;max-width:94%;margin:-34px auto 14px;background:var(--gr);color:#08201d;border-radius:10px;padding:8px 18px;text-align:center}
 .kernbundle-label b{display:block;font-size:14px;line-height:1.2}
 .kernbundle-label span{display:block;font-size:12px;opacity:.85;margin-top:2px}
 .kernbundle-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
