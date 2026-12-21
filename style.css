@@ -121,3 +121,18 @@ video.vid{width:100%;border-radius:8px;border:1px solid var(--ln);display:block;
 .future-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .future-foot{font-size:12px;color:var(--mut);text-align:center;margin:12px 0 0}
 @media(max-width:860px){.stufenmap-body{grid-template-columns:1fr}.kernbundle-cols{grid-template-columns:1fr}.future-cols{grid-template-columns:1fr 1fr}}
+
+/* ---- Gründer-Aktion ---- */
+.price-was{display:none}
+.founder-on .price-was{display:inline;text-decoration:line-through;opacity:.5;font-weight:400;font-size:.62em;margin-left:6px;color:var(--mut)}
+.founder-badge{display:none}
+.founder-on .founder-badge{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:#08201d;background:var(--gr);border-radius:999px;padding:2px 9px;vertical-align:middle}
+.founder-cd{display:none}
+.founder-on .founder-cd{display:block;margin:0 0 16px;padding:11px 15px;border:1px solid var(--gr);border-radius:10px;background:rgba(38,200,140,.08);font-size:14px;color:var(--tx)}
+.founder-cd b{color:var(--gr)}
+.founder-note{display:none}
+.founder-on .founder-note{display:inline}
+
+.seg{flex-wrap:wrap}
+.founder-home{display:block;margin:18px 0 4px;padding:11px 16px;border:1px solid var(--gr);border-radius:10px;background:rgba(38,200,140,.08);color:var(--tx);font-size:14px;font-weight:600;text-decoration:none;text-align:center}
+.founder-home:hover{background:rgba(38,200,140,.14)}
