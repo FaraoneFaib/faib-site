@@ -29,7 +29,7 @@
 <script>
 (function(){var b=document.querySelectorAll('.umsch button'),L=document.getElementById('leg'),imgs=document.querySelectorAll('.drei img'),
 T={dir:'Direction: grün = Gedächtnis von Aufwärtstrends · rot = von Abwärtstrends · gelb = Balance (beide Seiten etwa gleich).',
-den:'Density: Farbe nur nach der Anzahl gebündelter Linien – blau = wenige, gelbe/weiß = dicht.'},m='dir',fix=false,
+den:'Density: Farbe nur nach der Anzahl gebündelter Linien – blau = wenige, orange/weiß = dicht.'},m='dir',fix=false,
 ruhig=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 imgs.forEach(function(i){new Image().src=i.dataset.den;});
 function zeig(n){m=n;b.forEach(function(y){y.classList.toggle('an',y.dataset.m===n)});
