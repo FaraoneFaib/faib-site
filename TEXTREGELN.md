@@ -16,6 +16,13 @@ Zielgruppe: fortgeschrittene Trader. Ton: direkt, selbstbewusst, ehrlich.
 5. **Tonfall.** Kein „Schnell-reich"-Marketing, keine Versprechen. Fokus auf echte Preisstruktur und Kontext.
    Über die eigene Sache sprechen, nicht gegen andere abgrenzen.
 6. **Für Scanner formatieren.** Wichtige Schlagwörter **fett**, Listen statt Textblöcke, eine Aussage pro Absatz.
+7. **Startseite zeigt nur das Ergebnis.** Was sieht der Trader im Chart? Neue Begriffe sparsam:
+   Erklärungen wie Stufen 1–5, Price Emitter oder „bipolare Systeme" gehören auf die Unterseiten („Mehr erfahren").
+   Erlaubt auf der Startseite: N-Reihe / S-Reihe (mit Klartext-Überschrift), weil sie die Kaufentscheidung erklären.
+8. **Der stärkste Satz wird Überschrift.** Ein Kernsatz wie „Erst die Straße lesen, dann fahren." steht groß,
+   nicht versteckt im Fließtext.
+9. **Vor dem Call-to-Action wenig Text.** Karten vor einem Knopf (Test, Kauf): je Karte höchstens ein Satz.
+   Hinweise am Knopf (z. B. ATAS-Konto-Link beim Test) klein darunter, damit sie nicht ablenken.
 
 ## Ausgenommen
 
@@ -27,7 +34,9 @@ bleiben vollständig – auch wenn sie länger sind.
 - Keine Methodenbegriffe nach außen (z. B. MACD, SMA) und kein Vergleich mit fremden Indikatoren.
 - Keine Links/Domains in Modulbildern (ATAS-Prüfung).
 - ATAS-„About"-Text: max. 400 Zeichen inkl. Links (Produktseite + Feedback/Kontakt).
-- Namensschema: **-N** = Nexus (vernetzt, am gemeinsamen Bus) · **-S** = Solo (ohne Bus).
+- Namensschema: **-N** = Nexus (vernetzt, am gemeinsamen Bus) · **-S** = Solo (ohne Bus). Kürzel steht in Produkttiteln auf Start- und Preisseite.
+- Cockpit ist **inklusive** zur N-Reihe; Price Emitter wird **nur bei Correlation** genannt; Calibration ist **kostenlos für alle**.
+- Die Balance-Farbe bei Memory heißt **gelb** (nicht orange).
 
 ## Beispiel
 
