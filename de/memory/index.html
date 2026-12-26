@@ -8,11 +8,11 @@
 <div class="plattform"><b>Plattform: ATAS</b> · NinjaTrader, TradingView, MetaTrader auf Anfrage – <a href="../../impressum.html">schreib uns</a> · Kein ATAS-Konto? <a href="https://atas.net/de/?rs=oft279935" target="_blank" rel="sponsored noopener">Hier kostenlos starten*</a><br><span style="font-size:12px;color:var(--mut)">* Partnerlink: keine Mehrkosten für dich – ändert nichts am Preis.</span></div><br><span class="tag">jeder Markt</span><span class="tag">jeder Charttyp – Sekunden, Minuten, Range</span><span class="tag">Modus Simple &amp; Professional</span><span class="tag">nur Preisdaten – kein Orderflow nötig</span><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Lines</div><div class="reihe"><span class="s voll">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="leg"><span><span class="sw voll"></span>Hauptstufe</span><span><span class="sw mit"></span>unterstützt</span><span class="go">→ das Fünf-Stufen-Konzept</span></div></a><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Zones</div><div class="reihe"><span class="s">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s mit">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="leg"><span><span class="sw voll"></span>Hauptstufe</span><span><span class="sw mit"></span>unterstützt</span><span class="go">→ das Fünf-Stufen-Konzept</span></div></a></div></header>
 <main>
 <div class="card" style="margin-top:8px"><h3>Auf einen Blick</h3><ul>
-<li>Zwei Indikatoren in einem Modul: Memory Lines (diagonal, das Gedächtnis der Trends) und Memory Zones (horizontal, Wendepunkte).</li>
-<li>Zeigt, wo der Markt früher reagiert hat — und wo sich diese Bereiche vor dem Preis bündeln.</li>
-<li>Universell: jeder Markt, jeder Charttyp — du kalibrierst die Skala.</li>
-<li>Nur Preisdaten (Level 1) — kein Orderflow nötig.</li>
-<li>Reine Preisstruktur, nichts nachgemalt — Kontext statt Signal.</li>
+<li>Zwei Indikatoren, ein Modul: <b>Memory Lines</b> (schräg, Gedächtnis der Trends) und <b>Memory Zones</b> (waagrecht, Wendepunkte).</li>
+<li>Zeigt, wo der Markt früher reagierte, und wo sich das <b>vor dem Preis</b> bündelt.</li>
+<li>Jeder Markt, jeder Charttyp. Du kalibrierst die Skala.</li>
+<li>Nur Preis (Level 1), kein Orderflow.</li>
+<li>Reine Preisstruktur, nichts nachgemalt. Kontext statt Signal.</li>
 </ul></div>
 <section style="margin-top:8px">
 <div class="testbox-mount" id="test" data-include="testbox"></div>
@@ -29,7 +29,7 @@
 <script>
 (function(){var b=document.querySelectorAll('.umsch button'),L=document.getElementById('leg'),imgs=document.querySelectorAll('.drei img'),
 T={dir:'Direction: grün = Gedächtnis von Aufwärtstrends · rot = von Abwärtstrends · gelb = Balance (beide Seiten etwa gleich).',
-den:'Density: Farbe nur nach der Anzahl gebündelter Linien – blau = wenige, orange/weiß = dicht.'},m='dir',fix=false,
+den:'Density: Farbe nur nach der Anzahl gebündelter Linien – blau = wenige, gelbe/weiß = dicht.'},m='dir',fix=false,
 ruhig=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 imgs.forEach(function(i){new Image().src=i.dataset.den;});
 function zeig(n){m=n;b.forEach(function(y){y.classList.toggle('an',y.dataset.m===n)});
@@ -40,12 +40,12 @@ else{document.getElementById('auto').textContent='';}})();
 </script>
 
 <h2 id="concept">Was du siehst</h2>
-<p>Ein Markt vergisst nicht sofort. Trends und Wendepunkte hinterlassen Spuren, an denen der Preis später oft wieder reagiert. Die beiden Indikatoren zeigen diese Spuren auf zwei Arten.</p>
+<p>Ein Markt vergisst nicht sofort. Trends und Wenden hinterlassen Spuren, an denen der Preis später oft reagiert.</p>
 <div class="grid">
-<div class="card"><h3>Memory Lines – das schräge Gedächtnis der Trends</h3><p>Der Indikator zeichnet nicht eine Trendlinie, sondern sehr viele mögliche Trendlinien durch vergangene Wendepunkte – so, wie ein Trader sie von Hand zeichnen würde, nur vollständig. Die Linien laufen durch den ganzen Chart weiter, auch wenn der Trend längst vorbei ist. Wo sich viele von ihnen bei gleichem Preis und gleicher Zeit kreuzen, entsteht eine Zone. Weil die Linien schräg verlaufen, wandern auch die Zonen schräg durch die Zeit. Rechts der letzten Kerze siehst du, wo sich die heutigen Linien als Nächstes bündeln.</p></div>
-<div class="card"><h3>Memory Zones – das waagrechte Gedächtnis der Wendepunkte</h3><p>Jeder abgeschlossene Wendepunkt hinterlässt ein Preisniveau. Wo sich viele frühere Hochs und Tiefs stapeln, entsteht eine waagrechte Zone. Grün = überwiegend frühere Tiefs (war Unterstützung), rot = überwiegend frühere Hochs (war Widerstand), gelb = beides.</p></div></div>
+<div class="card"><h3>Memory Lines – das schräge Gedächtnis der Trends</h3><p>Nicht eine Trendlinie, sondern <b>alle möglichen</b> durch vergangene Wendepunkte, wie von Hand gezeichnet, nur vollständig. Sie laufen weiter, auch wenn der Trend vorbei ist. Wo sich viele bei gleichem Preis und gleicher Zeit kreuzen, entsteht eine <b>Zone</b>, die schräg durch die Zeit wandert. Rechts der letzten Kerze: wo sich die Linien <b>als Nächstes</b> bündeln.</p></div>
+<div class="card"><h3>Memory Zones – das waagrechte Gedächtnis der Wendepunkte</h3><p>Jede abgeschlossene Wende hinterlässt ein Preisniveau. Wo sich alte Hochs und Tiefs stapeln, entsteht ein <b>waagrechtes Band</b>. Grün = frühere Tiefs (Unterstützung), rot = frühere Hochs (Widerstand), gelb = beides.</p></div></div>
 <div class="grid"><figure><img src="../../img/memoryline_simpel.jpg" alt="Memory Lines – das schräge Gedächtnis: schräge Linien verbinden mindestens zwei Wendepunkte, grün = Winkel nach oben, rot = Winkel nach unten"><figcaption>Memory Lines: schräge Linien verbinden mindestens zwei Wendepunkte – grün steigend, rot fallend.</figcaption></figure><figure><img src="../../img/memoryzone_simpel.jpg" alt="Memory Zones – das waagrechte Gedächtnis: rote Widerstands-Bänder oben, grüne Unterstützungs-Bänder unten"><figcaption>Memory Zones: waagrechte Bänder aus früheren Wenden – grün = Unterstützung, rot = Widerstand.</figcaption></figure></div>
-<p class="note">Die Projektion ist keine Prognose. Sie verlängert die Linien, die es heute gibt, und zählt, wo sie sich bündeln werden. Wie der Algorithmus die Linien auswählt und die Bündel findet, ist der Kern des Werkzeugs und wird nicht veröffentlicht.</p>
+<p class="note">Die Projektion ist <b>keine Prognose</b>. Sie verlängert die heutigen Linien und zählt, wo sie sich bündeln. Wie Linien gewählt und Bündel gefunden werden, bleibt der geschützte Kern.</p>
 
 <h2 id="memory-lines">FAIB Memory Lines</h2><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Lines</div><div class="reihe"><span class="s voll">1 Marktzustand</span><span class="s voll">2 Kontext</span><span class="s">3 Ausführung</span><span class="s">4 Risiko</span><span class="s">5 Skalierung</span></div><div class="leg"><span><span class="sw voll"></span>Hauptstufe</span><span><span class="sw mit"></span>unterstützt</span><span class="go">→ das Fünf-Stufen-Konzept</span></div></a>
 <p><b>Die Frage dahinter:</b> Wo treffen sich alte Trends heute und morgen?</p>
@@ -57,16 +57,16 @@ else{document.getElementById('auto').textContent='';}})();
 <p><b>Tipp:</b> den Indikator zweimal einfügen – einmal „All“ mit geringer Deckkraft als Hintergrund, einmal „Unbroken“ kräftiger darüber.</p>
 <figure><img src="../../img/btc.jpg" alt="Bitcoin Memory Lines Unbroken mit 100-Tage-Projektion"><figcaption>Bitcoin 2019 – Dez. 2026, Unbroken, Look ahead 2400 Stunden (100 Tage).</figcaption></figure>
 <h3>Die Farben als Kontext lesen: Balance und Imbalance</h3>
-<p>Memory Lines liest man am besten als Kontext – eine Landkarte des Geländes, kein Auslöser. Im Modus Direction wird jede Zelle danach gefärbt, welche Trendlinien in ihr überwiegen:</p>
+<p>Lies Memory Lines als <b>Landkarte</b>, nicht als Auslöser. Im Modus Direction zählt, welche Linien in einer Zelle überwiegen:</p>
 <ul>
-<li><strong>Gelb = Balance-Zone.</strong> Steigende und fallende Linien sind etwa gleich stark. Keine Seite hat das Gedächtnis auf ihrer Seite – hier pendelt der Markt gern hin und her.</li>
-<li><strong>Klar grün oder rot = Imbalance-Zone.</strong> Das Gedächtnis ist einseitig: überwiegend steigende Linien (grün) oder überwiegend fallende (rot). Läuft der Preis durch so einen Bereich, bewegt er sich meist mit weniger Hin und Her.</li>
-<li><strong>Dunkle Lücken = kein Gedächtnis.</strong> Wenige oder keine Linien – freier Raum.</li>
+<li><b>Gelb = Balance.</b> Beide Seiten etwa gleich, der Markt pendelt gern.</li>
+<li><b>Klar grün/rot = Imbalance.</b> Das Gedächtnis ist einseitig. Läuft der Preis hindurch, meist mit weniger Hin und Her.</li>
+<li><b>Dunkle Lücken</b> = kein Gedächtnis, freier Raum.</li>
 </ul>
-<p>Die Farben zeigen die Struktur, wie sie jetzt steht – nur aus bestätigten Wendepunkten gebaut, nichts wird nachträglich neu berechnet oder übermalt. Sie beschreiben das Gedächtnis des Marktes, keine Prognose. Nutze sie zusammen mit deinen eigenen Einstiegen und Marken.</p>
+<p>Nur aus bestätigten Wendepunkten, nichts wird nachträglich übermalt. Struktur, keine Prognose.</p>
 <figure><img src="../../img/bal.jpg" alt="MNQ Memory Lines: gelbe Balance-Zone um den Preis, grüne und rote Imbalance darüber und darunter"><figcaption>MNQ: Der Preis bewegt sich in der gelben Balance-Zone, darüber grüne, darunter rote Imbalance.</figcaption></figure>
 <h3>Eine Woche im Replay – Tag für Tag</h3>
-<p>Gold-Futures, 5 Min, von Fr 04.12. bis Fr 11.12.2026, aufgenommen im ATAS-Replay. Jedes Bild zeigt nur, was zu diesem Zeitpunkt bekannt war – nichts Späteres fließt ein. Achte darauf, wie die gelben und grünen Bereiche schon da sind, bevor der Preis ankommt.</p>
+<p>Gold, 5 Min, 04.–11.12.2026 im ATAS-Replay. Jedes Bild kennt nur, was damals bekannt war. Achte darauf: Gelb und Grün sind da, <b>bevor</b> der Preis ankommt.</p>
 <div class="woche"><figure><img id="gw_img" src="../../img/gw1.jpg" alt="Gold Memory Lines Replay, Tag 1"></figure>
 <div class="wsteu"><button id="gw_zur" aria-label="Vorheriger Tag">‹</button><input type="range" id="gw_r" min="1" max="6" step="1" value="1" aria-label="Tag"><button id="gw_vor" aria-label="Nächster Tag">›</button></div>
 <p class="wtxt"><b id="gw_tag"></b> – <span id="gw_txt"></span></p><span class="auto" id="gw_auto">läuft automatisch · Klick oder Ziehen hält an</span></div>
@@ -92,8 +92,8 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <figure><img src="../../img/swing_hit_grid_de.svg" alt="Swing Size, Hit Width und Grid Height visuell erklärt – die drei Stellhebel der Memory-Indikatoren"><figcaption>Die drei Stellhebel auf einen Blick: Swing Size (welche Wenden zählen), Hit Width (Toleranz beim Wiederfinden), Grid Height (Rasterfeinheit).</figcaption></figure>
 <p class="note">Memory Zones sind eine Lesehilfe: In unseren Tests fielen die waagrechten Niveaus in einem Zeitraum auf, wurden in einem zweiten aber nicht bestätigt.</p>
 <h3>Druck vom Preis aus</h3>
-<p>Memory Zones messen auch, wie das Gedächtnis um den aktuellen Preis verteilt ist. Die Zonen über dem Preis wirken als Decke (Ceiling), die darunter als Boden (Floor). Beide werden als Anteil neben dem Preis angezeigt.</p>
-<p>Die Druck-Matrix unter dem Chart zeigt diese Verteilung über die Zeit – je eine Zeile für die nächsten 1, 2, 3, 5 und 10 Bänder und für alle Bänder. Grün = mehr Gedächtnis unten (Boden), rot = mehr oben (Decke). Die kurzen Zeilen drehen schnell, „all“ zeigt das größere Bild. Rechts: die Werte jetzt am Preis.</p>
+<p>Zonen über dem Preis = <b>Decke</b> (Ceiling), darunter = <b>Boden</b> (Floor), beide als Anteil am Preis.</p>
+<p>Die <b>Druck-Matrix</b> zeigt das über die Zeit: Zeilen für die nächsten 1, 2, 3, 5, 10 und alle Bänder. Grün = mehr Boden, rot = mehr Decke. Kurze Zeilen drehen schnell, „all“ zeigt das große Bild. Rechts: die Werte jetzt am Preis.</p>
 <figure><img src="../../img/druck.jpg" alt="MNQ Memory Zones mit Ceiling-/Floor-Anteil und Druck-Matrix unter dem Chart"><figcaption>MNQ, mehrere Wochen: Memory Zones mit Ceiling-/Floor-Anteil am Preis und der Druck-Matrix unter dem Chart.</figcaption></figure>
 <p class="note">Reine Struktur: Der Druck wird nur aus den Zonen berechnet, also aus dem Preis. Kontext, kein Signal.</p>
 
@@ -123,27 +123,27 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <tr><td>Mehrtagesblick</td><td>15 Min</td><td>30–60 Tage</td><td>45–75 Min</td><td>256</td><td>1 Tag</td></tr>
 <tr><td>Großes Bild</td><td>15 Min / 1 h</td><td>60–300 Tage</td><td>2–4 h</td><td>512+</td><td>mehrere Tage</td></tr></table>
 <h3>Jeder Charttyp</h3>
-<p>Beide Indikatoren nutzen reine Preisstruktur – Wendepunkte und was daraus folgt, sonst nichts. Deshalb funktionieren sie auf Sekunden-, Minuten- und Range-Charts gleichermaßen. Einstellungen wie Lookback, Grid width und Look ahead sind in Zeit angegeben; auf Range- oder Sekundencharts passt du sie an das Tempo deiner Balken an. Wie bei jedem Werkzeug prägen die Einstellungen, was du siehst – wähle sie passend zu deiner Handelsweise.</p>
+<p>Reine Preisstruktur, darum auf Sekunden-, Minuten- und Range-Charts. Lookback, Grid width und Look ahead sind in Zeit angegeben; bei Range- oder Sekundencharts an das Tempo anpassen.</p>
 <figure><img src="../../img/sek.jpg" alt="MNQ-Sekundenchart mit FAIB Memory Lines, Memory Zones und Druck-Matrix"><figcaption>MNQ im 30-Sekunden-Chart: Memory Lines, dazu Ceiling-/Floor-Anteil und Druck-Matrix aus den Memory Zones.</figcaption></figure>
 
 
 <h2 id="kontext">So liest du es</h2>
-<p>Ein Beispiel, wie ein Profi die Struktur liest – als Interpretation, nicht als Signal. <b>Grün</b> heißt: die steigenden Linien dominieren – eine Imbalance nach oben. <b>Rot</b> heißt: die fallenden dominieren – eine Imbalance nach unten. Beide „wollen“ eine Richtung. <b>Orange</b> ist <b>Balance</b>: grün und rot sind gleichzeitig präsent, keine Seite setzt sich durch. Die waagrechten Bänder sind Memory Zones – Regale aus vielen alten Wenden.</p>
-<figure><img src="../../img/memory_kontext_chart.png" alt="MNQ mit Memory Lines und Zones: grüne und rote Imbalance-Flächen, orange Balance-Zone, waagrechte Memory-Zonen"><figcaption>MNQ (Nov–Dez): grüne/rote Imbalance-Flächen, orange Balance-Zone und waagrechte Memory-Zonen.</figcaption></figure>
+<p>So liest ein Profi die Struktur, als Interpretation, nicht als Signal. Grün = steigende Linien dominieren, rot = fallende. Gelb = <b>Balance</b>, keine Seite setzt sich durch. Die waagrechten Bänder sind Memory Zones: Regale aus alten Wenden.</p>
+<figure><img src="../../img/memory_kontext_chart.png" alt="MNQ mit Memory Lines und Zones: grüne und rote Imbalance-Flächen, gelbe Balance-Zone, waagrechte Memory-Zonen"><figcaption>MNQ (Nov–Dez): grüne/rote Imbalance-Flächen, gelbe Balance-Zone und waagrechte Memory-Zonen.</figcaption></figure>
 <ul>
 <li>Ende Nov: Anlauf ans obere Band (~28.100) in der grünen Imbalance → Ablehnung.</li>
 <li>Anfang Dez: Konsolidierung darunter, kein Halt → Bruch nach unten.</li>
-<li>7.–11. Dez: durch die orange Balance-Zone in die rote Imbalance, Halt am unteren Memory-Band ~26.000–26.400 → Gegenbewegung.</li>
-<li>15.–18. Dez: zurück durch die orange Balance in die grüne Imbalance, Test desselben Niveaus ~28.126 wie Ende Nov.</li>
+<li>7.–11. Dez: durch die gelbe Balance-Zone in die rote Imbalance, Halt am unteren Memory-Band ~26.000–26.400 → Gegenbewegung.</li>
+<li>15.–18. Dez: zurück durch die gelbe Balance in die grüne Imbalance, Test desselben Niveaus ~28.126 wie Ende Nov.</li>
 <li>Jetzt: die Look-ahead-Linien projizieren die Fortsetzung. Die Frage: hält die zurückeroberte Zone – oder Ablehnung wie Ende Nov?</li>
 </ul>
-<p class="note">Das Werkzeug zeigt, wo eine Seite dominiert (grün/rot = Imbalance) und wo sich beide die Waage halten (orange = Balance). Balance ist dabei relativ und hängt von den Parametern ab – entscheidend sind die Levels, denen du über die Zeit vertraust. Interpretation, kein Signal, keine Anlageberatung.</p>
+<p class="note">Das Werkzeug zeigt, wo eine Seite dominiert (grün/rot = Imbalance) und wo sich beide die Waage halten (gelb = Balance). Balance ist dabei relativ und hängt von den Parametern ab – entscheidend sind die Levels, denen du über die Zeit vertraust. Interpretation, kein Signal, keine Anlageberatung.</p>
 
 <h2 id="szenarien">Analyse-Szenarien</h2>
 <p>So setzt du FAIB Memory Lines &amp; Zones in der Analyse ein – Situation → was das Tool zeigt → was du damit machst.</p>
 <ul>
 <li><b>Wo reagiert der Markt als Nächstes – bevor der Preis dort ist?</b> Der Kurs läuft in freien Raum; die schrägen Memory Lines bündeln sich rechts der letzten Kerze. → Du markierst diese Bündelung als Zone, die du beobachtest.</li>
-<li><b>Durchgang durch die Balance-Zone.</b> Der Preis nähert sich der orangen Zone, in der grün und rot gleichzeitig präsent sind (Balance, keine Seite dominiert). → Du erwartest dort keine klare Seite und beobachtest, in welche Imbalance (grün oder rot) der Markt als Nächstes kippt.</li>
+<li><b>Durchgang durch die Balance-Zone.</b> Der Preis nähert sich der gelben Zone, in der grün und rot gleichzeitig präsent sind (Balance, keine Seite dominiert). → Du erwartest dort keine klare Seite und beobachtest, in welche Imbalance (grün oder rot) der Markt als Nächstes kippt.</li>
 <li><b>Ist das alte Niveau noch relevant?</b> Eine Memory Zone wurde schon mehrfach berührt (Dichte sichtbar). → Du entscheidest, ob das Regal noch trägt oder bereits abgearbeitet ist.</li>
 <li><b>Unterstützung aus der Erinnerung.</b> Der Preis fällt in die rote Imbalance, direkt auf ein unteres Memory-Band mit vielen alten Wenden. → Du beobachtest das Band als mögliche Unterstützung.</li>
 <li><b>Tiefe nach Kontext wählen.</b> Beim Trading ~10 Tage (fein, flüssig), zur Analyse 20–90 Tage (tiefer). → Du stellst die Tiefe passend zu deiner Frage ein.</li>

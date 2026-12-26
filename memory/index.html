@@ -8,11 +8,11 @@
 <div class="plattform"><b>Platform: ATAS</b> · NinjaTrader, TradingView, MetaTrader on request – <a href="../impressum.html">write to us</a> · No ATAS account? <a href="https://atas.net/?rs=oft279935" target="_blank" rel="sponsored noopener">Start free here*</a><br><span style="font-size:12px;color:var(--mut)">* Partner link: no extra cost to you – your price stays the same.</span></div><br><span class="tag">any market</span><span class="tag">any chart type – seconds, minutes, range</span><span class="tag">Simple &amp; Professional mode</span><span class="tag">price data only – no order flow needed</span><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Lines</div><div class="reihe"><span class="s voll">1 Market state</span><span class="s voll">2 Context</span><span class="s">3 Execution</span><span class="s">4 Risk</span><span class="s">5 Scaling</span></div><div class="leg"><span><span class="sw voll"></span>main level</span><span><span class="sw mit"></span>supports</span><span class="go">→ the five-level concept</span></div></a><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Zones</div><div class="reihe"><span class="s">1 Market state</span><span class="s voll">2 Context</span><span class="s mit">3 Execution</span><span class="s">4 Risk</span><span class="s">5 Scaling</span></div><div class="leg"><span><span class="sw voll"></span>main level</span><span><span class="sw mit"></span>supports</span><span class="go">→ the five-level concept</span></div></a></div></header>
 <main>
 <div class="card" style="margin-top:8px"><h3>At a glance</h3><ul>
-<li>Two indicators in one module: Memory Lines (diagonal, the memory of trends) and Memory Zones (horizontal, turning points).</li>
-<li>Shows where the market reacted before — and where those areas bundle ahead of price.</li>
-<li>Universal: any market, any chart type — you calibrate the scale.</li>
+<li>Two indicators, one module: <b>Memory Lines</b> (diagonal, memory of trends) and <b>Memory Zones</b> (horizontal, turning points).</li>
+<li>Shows where the market reacted before, and where that bundles <b>ahead of price</b>.</li>
+<li>Any market, any chart type. You calibrate the scale.</li>
 <li>Price data only (Level 1) — no order flow needed.</li>
-<li>Pure price structure, nothing repainted — context, not signals.</li>
+<li>Pure price structure, nothing repainted. Context, not signals.</li>
 </ul></div>
 <section style="margin-top:8px">
 <div class="testbox-mount" id="test" data-include="testbox"></div>
@@ -40,12 +40,12 @@ else{document.getElementById('auto').textContent='';}})();
 </script>
 
 <h2 id="concept">What you see</h2>
-<p>A market does not forget immediately. Trends and turning points leave traces where price often reacts again later. The two indicators show these traces in two ways.</p>
+<p>A market does not forget immediately. Trends and turns leave traces where price often reacts later.</p>
 <div class="grid">
-<div class="card"><h3>Memory Lines – the diagonal memory of trends</h3><p>The indicator does not draw one trend line but very many possible trend lines through past turning points – the way a trader might draw them by hand, only complete. The lines keep running through the whole chart, even after a trend is over. Where many of them cross at the same price and time, a zone appears. Because the lines are diagonal, the zones move diagonally through time. To the right of the last candle you see where today's lines will bundle next.</p></div>
-<div class="card"><h3>Memory Zones – the horizontal memory of turning points</h3><p>Every finished turning point leaves a price level. Where many former highs and lows stack up, a horizontal zone appears. Green = mostly former lows (was support), red = mostly former highs (was resistance), yellow = both.</p></div></div>
+<div class="card"><h3>Memory Lines – the diagonal memory of trends</h3><p>Not one trend line but <b>all possible ones</b> through past turning points, as drawn by hand, only complete. They keep running after the trend is over. Where many cross at the same price and time, a <b>zone</b> forms and travels diagonally through time. Right of the last candle: where the lines bundle <b>next</b>.</p></div>
+<div class="card"><h3>Memory Zones – the horizontal memory of turning points</h3><p>Every finished turn leaves a price level. Where old highs and lows stack, a <b>horizontal band</b> forms. Green = former lows (support), red = former highs (resistance), yellow = both.</p></div></div>
 <div class="grid"><figure><img src="../img/memoryline_simpel_en.jpg" alt="Memory Lines – the angled memory: diagonal lines connect at least two pivots, green = upward angle, red = downward angle"><figcaption>Memory Lines: diagonal lines connect at least two turning points – green rising, red falling.</figcaption></figure><figure><img src="../img/memoryzone_simpel_en.jpg" alt="Memory Zones – the horizontal memory: red resistance bands on top, green support bands below"><figcaption>Memory Zones: horizontal bands from past turns – green = support, red = resistance.</figcaption></figure></div>
-<p class="note">The projection is not a forecast. It extends the lines that exist today and counts where they will bundle. How the algorithm selects the lines and finds the bundles is the core of the tool and is not published.</p>
+<p class="note">The projection is <b>not a forecast</b>. It extends today's lines and counts where they bundle. How lines are chosen and bundles found stays the protected core.</p>
 
 <h2 id="memory-lines">FAIB Memory Lines</h2><a class="stufen" href="../insights/index.html"><div class="kopf">FAIB Memory Lines</div><div class="reihe"><span class="s voll">1 Market state</span><span class="s voll">2 Context</span><span class="s">3 Execution</span><span class="s">4 Risk</span><span class="s">5 Scaling</span></div><div class="leg"><span><span class="sw voll"></span>main level</span><span><span class="sw mit"></span>supports</span><span class="go">→ the five-level concept</span></div></a>
 <p><b>Question it answers:</b> Where do old trends meet today and tomorrow?</p>
@@ -57,16 +57,16 @@ else{document.getElementById('auto').textContent='';}})();
 <p><b>Tip:</b> add the indicator twice – once “All” with low opacity as background, once “Unbroken” stronger on top.</p>
 <figure><img src="../img/btc.jpg" alt="Bitcoin Memory Lines unbroken with 100 day projection"><figcaption>Bitcoin 2019 – Dec 2026, Unbroken, look ahead 2400 hours (100 days).</figcaption></figure>
 <h3>Reading the colors as context: balance and imbalance</h3>
-<p>Memory Lines is best read as context – a map of the terrain, not a trigger. In Direction mode each cell is colored by which trend lines dominate it:</p>
+<p>Read Memory Lines as a <b>map</b>, not a trigger. In Direction mode, what counts is which lines dominate a cell:</p>
 <ul>
-<li><strong>Yellow = balance zone.</strong> Rising and falling lines are about equally strong. Neither side has the memory on its side – this is where the market tends to play back and forth.</li>
-<li><strong>Clear green or red = imbalance zone.</strong> The memory is one-sided: mostly rising lines (green) or mostly falling lines (red). Price passing through such an area tends to move with less back and forth.</li>
-<li><strong>Dark gaps = no memory.</strong> Few or no lines – free space.</li>
+<li><b>Yellow = balance.</b> Both sides about equal, the market likes to swing.</li>
+<li><b>Clear green/red = imbalance.</b> The memory is one-sided. Price passing through usually moves with less back and forth.</li>
+<li><b>Dark gaps</b> = no memory, open space.</li>
 </ul>
-<p>The colors show the structure as it stands now – built only from confirmed turning points, nothing is recalculated or repainted afterwards. They describe the memory of the market, not a forecast. Use them together with your own entries and levels.</p>
+<p>Built only from confirmed turning points, nothing repainted later. Structure, not a forecast.</p>
 <figure><img src="../img/bal.jpg" alt="MNQ Memory Lines: yellow balance zone around price, green and red imbalance above and below"><figcaption>MNQ: price moving inside the yellow balance zone, with green imbalance above and red imbalance below.</figcaption></figure>
 <h3>One week in replay – day by day</h3>
-<p>Gold futures, 5 min, from Fri 04 Dec to Fri 11 Dec 2026, recorded in the ATAS replay. Each picture shows only what was known at that moment – nothing later is used. Watch how the yellow and green areas are already there before price arrives.</p>
+<p>Gold, 5 min, 04–11 Dec 2026 in the ATAS replay. Each image knows only what was known then. Watch: yellow and green are there <b>before</b> price arrives.</p>
 <div class="woche"><figure><img id="gw_img" src="../img/gw1.jpg" alt="Gold Memory Lines replay, day 1"></figure>
 <div class="wsteu"><button id="gw_zur" aria-label="Previous day">‹</button><input type="range" id="gw_r" min="1" max="6" step="1" value="1" aria-label="Day"><button id="gw_vor" aria-label="Next day">›</button></div>
 <p class="wtxt"><b id="gw_tag"></b> – <span id="gw_txt"></span></p><span class="auto" id="gw_auto">plays automatically · click or drag to stop</span></div>
@@ -92,8 +92,8 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <figure><img src="../img/swing_hit_grid_en.svg" alt="Swing Size, Hit Width and Grid Height visually explained – the three control levers of the Memory indicators"><figcaption>The three levers at a glance: Swing Size (which turns count), Hit Width (tolerance when revisiting), Grid Height (resolution).</figcaption></figure>
 <p class="note">Memory Zones are a reading aid: in our tests the horizontal levels stood out in one period but were not confirmed in a second one.</p>
 <h3>Pressure from price</h3>
-<p>Memory Zones also measure how the memory around the current price is balanced. The zones above price act as ceiling, the zones below as floor. Ceiling and floor are shown as a share next to price.</p>
-<p>The pressure matrix below the chart shows this balance over time – one row each for the nearest 1, 2, 3, 5 and 10 bands and for all bands. Green = more memory below (floor), red = more above (ceiling). The short rows turn quickly, “all” shows the larger picture. On the right: the values right now at price.</p>
+<p>Zones above price = <b>ceiling</b>, below = <b>floor</b>, both as a share at price.</p>
+<p>The <b>pressure matrix</b> shows this over time: rows for the next 1, 2, 3, 5, 10 and all bands. Green = more floor, red = more ceiling. Short rows turn fast, “all” shows the big picture. Right: the values now at price.</p>
 <figure><img src="../img/druck.jpg" alt="MNQ Memory Zones with ceiling and floor share and the pressure matrix below the chart"><figcaption>MNQ, several weeks: Memory Zones with ceiling/floor share at price and the pressure matrix below the chart.</figcaption></figure>
 <p class="note">Pure structure: the pressure is calculated only from the zones, i.e. from price. Context, not a signal.</p>
 
@@ -123,27 +123,27 @@ if(!ruhig){setInterval(function(){if(!fix)zeig(i<6?i+1:1);},3500);}else{stopp();
 <tr><td>Multi-day view</td><td>15 min</td><td>30–60 days</td><td>45–75 min</td><td>256</td><td>1 day</td></tr>
 <tr><td>Big picture</td><td>15 min / 1 h</td><td>60–300 days</td><td>2–4 h</td><td>512+</td><td>several days</td></tr></table>
 <h3>Any chart type</h3>
-<p>Both indicators use pure price structure – turning points and what follows from them, nothing else. That is why they work on second, minute and range charts alike. Settings such as lookback, grid width and look ahead are given in time; on range or second charts, adjust them to the speed of your bars. As with any tool, the settings shape what you see – choose them to match the way you trade.</p>
+<p>Pure price structure, so it works on second, minute and range charts. Lookback, grid width and look ahead are set in time; adjust them to your bar speed on range or second charts.</p>
 <figure><img src="../img/sek.jpg" alt="MNQ second chart with FAIB Memory Lines, Memory Zones and the pressure matrix"><figcaption>MNQ on a 30-second chart: Memory Lines, with ceiling/floor share and pressure matrix from Memory Zones.</figcaption></figure>
 
 
 <h2 id="kontext">How to read it</h2>
-<p>An example of how a pro reads the structure – interpretation, not a signal. <b>Green</b> means the rising lines dominate – an imbalance to the upside. <b>Red</b> means the falling lines dominate – an imbalance to the downside. Both “want” a direction. <b>Orange</b> is <b>balance</b>: green and red are present at the same time, neither side prevails. The horizontal bands are Memory Zones – shelves from many past turns.</p>
-<figure><img src="../img/memory_kontext_chart.png" alt="MNQ with Memory Lines and Zones: green and red imbalance areas, orange balance zone, horizontal memory zones"><figcaption>MNQ (Nov–Dec): green/red imbalance areas, orange balance zone and horizontal memory zones.</figcaption></figure>
+<p>How a pro reads the structure, as interpretation, not a signal. Green = rising lines dominate, red = falling. Yellow = <b>balance</b>, neither side wins. The horizontal bands are Memory Zones: shelves of old turns.</p>
+<figure><img src="../img/memory_kontext_chart.png" alt="MNQ with Memory Lines and Zones: green and red imbalance areas, yellow balance zone, horizontal memory zones"><figcaption>MNQ (Nov–Dec): green/red imbalance areas, yellow balance zone and horizontal memory zones.</figcaption></figure>
 <ul>
 <li>Late Nov: push to the upper band (~28,100) in the green imbalance → rejection.</li>
 <li>Early Dec: consolidation below, no hold → break lower.</li>
-<li>7–11 Dec: through the orange balance zone into the red imbalance, hold at the lower memory band ~26,000–26,400 → bounce.</li>
-<li>15–18 Dec: back through the orange balance into the green imbalance, test of the same level ~28,126 as in late Nov.</li>
+<li>7–11 Dec: through the yellow balance zone into the red imbalance, hold at the lower memory band ~26,000–26,400 → bounce.</li>
+<li>15–18 Dec: back through the yellow balance into the green imbalance, test of the same level ~28,126 as in late Nov.</li>
 <li>Now: the look-ahead lines project the continuation. The question: does the reclaimed zone hold – or rejection like late Nov?</li>
 </ul>
-<p class="note">The tool shows where one side dominates (green/red = imbalance) and where the two are in balance (orange = both present). Balance is relative and depends on the parameters – what matters are the levels you choose to trust over time. Interpretation, not a signal, not investment advice.</p>
+<p class="note">The tool shows where one side dominates (green/red = imbalance) and where the two are in balance (yellow = both present). Balance is relative and depends on the parameters – what matters are the levels you choose to trust over time. Interpretation, not a signal, not investment advice.</p>
 
 <h2 id="szenarien">Analysis scenarios</h2>
 <p>How you use FAIB Memory Lines &amp; Zones in analysis – situation → what the tool shows → what you do with it.</p>
 <ul>
 <li><b>Where will the market react next – before price is there?</b> Price runs into open space; the angled memory lines bundle to the right of the last candle. → You mark that bundle as a zone to watch.</li>
-<li><b>Passing through the balance zone.</b> Price approaches the orange zone where green and red are present at the same time (balance, no dominant side). → You expect no clear side there and watch which imbalance (green or red) the market tips into next.</li>
+<li><b>Passing through the balance zone.</b> Price approaches the yellow zone where green and red are present at the same time (balance, no dominant side). → You expect no clear side there and watch which imbalance (green or red) the market tips into next.</li>
 <li><b>Is the old level still relevant?</b> A memory zone has been touched several times (density visible). → You decide whether the shelf still holds or is already worked off.</li>
 <li><b>Support from memory.</b> Price drops into the red imbalance, right onto a lower memory band with many past turns. → You watch the band as possible support.</li>
 <li><b>Choose depth by context.</b> ~10 days while trading (fine, smooth), 20–90 days for analysis (deeper). → You set the depth to match your question.</li>
